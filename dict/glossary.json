@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "project": "su_Antigravity_CN",
+    "style": "unified-chinese",
+    "description": "术语统一规范与英文保留白名单（由 scripts/lint-dict.mjs 在构建/质检期自动校验）"
+  },
+  "preserveEnglish": [
+    "Git",
+    "GitHub",
+    "PR",
+    "Diff",
+    "Commit",
+    "Branch",
+    "Merge",
+    "Rebase",
+    "Stash",
+    "CLI",
+    "API",
+    "SDK",
+    "Debug",
+    "Cache",
+    "Log",
+    "JSON",
+    "YAML",
+    "Markdown",
+    "Regex",
+    "CRLF",
+    "LF",
+    "VSIX",
+    "URL",
+    "SSH",
+    "WSL",
+    "HTTP",
+    "HTTPS",
+    "OAuth",
+    "Passkey",
+    "DOM",
+    "Token",
+    "MCP",
+    "Hook",
+    "Sidecar",
+    "OK",
+    "Antigravity",
+    "Gemini",
+    "Claude",
+    "Google",
+    "IDE",
+    "HID",
+    "USB"
+  ],
+  "canonicalTerms": {
+    "Agent": {
+      "preferred": "智能体",
+      "forbidden": ["代理", "特工"]
+    },
+    "Workspace": {
+      "preferred": "工作区",
+      "forbidden": ["工作空间"]
+    },
+    "Sandbox": {
+      "preferred": "沙箱",
+      "forbidden": ["沙盒"]
+    },
+    "Artifact": {
+      "preferred": "产物",
+      "forbidden": ["工件", "构件", "制品"]
+    },
+    "Prompt": {
+      "preferred": "提示词",
+      "forbidden": []
+    }
+  }
+}

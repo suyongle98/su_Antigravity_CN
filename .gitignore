@@ -1,0 +1,9 @@
+# 内部设计与临时文件
+Antigravity汉化洁净室方案.md
+*-scan.json
+*.log
+*.zip
+*.tmp
+node_modules/
+.DS_Store
+Thumbs.db

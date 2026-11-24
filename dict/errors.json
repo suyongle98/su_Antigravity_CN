@@ -1,0 +1,1096 @@
+{
+  "meta": {
+    "description": "前端与通用报错专用库（基于 Antigravity v2.35.1 官方前端报错扫描，风格：中文人话清晰结论 + 保留关键错误码/技术细节）"
+  },
+  "exact": {
+    "Error": "错误",
+    "Errors": "错误列表",
+    "Error:": "错误：",
+    "Error Details:": "错误详情：",
+    "Error ID:": "错误 ID：",
+    "Full Error": "完整报错",
+    "Show Error": "展开报错",
+    "Hide Error": "收起报错",
+    "Copy error messages": "复制报错信息",
+    "Failed": "失败",
+    "Blocked": "已拦截",
+    "Blocked, needs input": "已暂停，需要你输入或确认",
+    "Timeout:": "超时：",
+    "Something went wrong": "发生异常，请重试或查看日志",
+    "Something went wrong.": "发生异常，请重试或查看日志。",
+    "Something went wrong!": "发生异常，请重试或查看日志！",
+    "An unexpected error occurred": "发生未预期的错误",
+    "An unexpected error occurred.": "发生未预期的错误。",
+    "An error was thrown.": "执行过程中抛出异常。",
+    "Unknown error": "未知错误",
+    "Network error": "网络错误，请检查网络连接或系统代理配置",
+    "Failed to fetch": "网络请求失败（Failed to fetch），请检查网络连接或代理设置",
+    "Request timed out": "请求超时，请检查网络状况后重试",
+    "Connection timed out": "连接超时，请检查网络或目标主机状态",
+    "Connection refused": "连接被拒绝（Connection refused），目标服务可能未启动",
+    "Connection reset": "连接被重置（Connection reset），请检查网络或代理稳定性",
+    "Connection lost": "连接已断开，正在等待重连或请手动重试",
+    "Couldn't connect": "无法建立连接",
+    "Couldn't connect to": "无法连接到",
+    "No internet connection": "当前无网络连接，请检查网络设置",
+    "No internet. Agent features may not work.": "当前无网络连接，智能体功能可能无法正常工作。",
+    "Offline": "当前处于离线状态",
+    "Service unavailable": "服务暂时不可用（Service Unavailable），请稍后重试",
+    "Internal server error": "服务器内部错误（Internal Server Error），请稍后重试",
+    "Bad gateway": "网关错误（Bad Gateway），上游服务暂时异常",
+    "Gateway timeout": "网关超时（Gateway Timeout），请稍后重试",
+    "Authentication failed": "身份认证失败，请重新登录账号",
+    "Authentication required": "需要身份认证，请先登录",
+    "Authentication expired": "身份认证已过期，请重新登录",
+    "Session expired": "登录会话已过期，请重新登录",
+    "Your session has expired. Please log back in to continue.": "登录会话已过期，请重新登录后继续。",
+    "There was an error with your authentication. To log in, click": "身份认证出现异常，请点击重新登录",
+    "Sign-in failed:": "登录失败：",
+    "Failed to refresh credentials": "刷新凭据失败，请重新登录或检查网络",
+    "Automation credentials expired": "自动化任务凭据已过期",
+    "Automation credentials expiring soon": "自动化任务凭据即将过期",
+    "Credentials for one or more automations have expired.": "一个或多个自动化任务的授权凭据已过期。",
+    "Credentials for one or more automations expire in less than a week.": "一个或多个自动化任务的凭据将在一周内过期。",
+    "Token expired": "访问令牌（Token）已过期，请重新认证",
+    "Invalid credentials": "凭据无效，请检查账号或密钥配置",
+    "Unauthorized": "未授权（Unauthorized），请检查登录状态或权限",
+    "Access denied": "访问被拒绝（Access Denied），请检查账号或系统权限",
+    "Access restricted": "访问受限",
+    "Permission denied": "权限不足（Permission Denied），无法执行此操作",
+    "Forbidden": "禁止访问（403 Forbidden），当前账号无权使用此资源",
+    "Rate limit exceeded": "已触发速率限制（Rate Limit），请稍候再试",
+    "Too many requests": "请求过于频繁（429 Too Many Requests），请稍后再试",
+    "Too many requests, please try again in a bit!": "请求过于频繁，请稍候再试！",
+    "Quota exceeded": "配额已用尽（Quota Exceeded），请等待周期重置或切换模型",
+    "Quota reached": "配额已达上限，请等待配额重置或切换其他模型",
+    "Model quota reached": "当前模型配额已用尽，请等待重置或切换其他模型",
+    "Baseline model quota reached": "基础模型配额已达上限",
+    "Insufficient AI Credits": "AI 额度不足",
+    "Conversation limit reached": "已达到对话数量上限",
+    "Daily conversation limit reached": "已达到每日对话数量上限",
+    "Too many environments running": "当前同时运行的环境过多",
+    "Context length exceeded": "上下文长度超出模型上限，建议使用 /compact 精简上下文或开启新对话",
+    "Token limit exceeded": "Token 数量超出上限，请精简输入或开启新对话",
+    "Content filtered": "响应因安全策略被过滤，请调整提示词后重试",
+    "Model unavailable": "所选模型当前不可用，请稍后重试或切换其他模型",
+    "Model overloaded": "模型服务当前负载过高，请稍后重试",
+    "Error Loading Models": "加载模型列表失败",
+    "Model Summarization Failed": "模型摘要生成失败",
+    "Agent terminated due to error": "智能体因发生错误而终止",
+    "Agent execution failed.": "智能体执行失败。",
+    "User cancelled agent execution.": "用户已取消智能体执行。",
+    "Custom Agent Error:": "自定义智能体错误：",
+    "Manager Error": "管理器错误",
+    "Process Error": "进程错误",
+    "You can prompt the model to try again or start a new conversation if the error persists.": "你可以要求模型重试；如果错误持续出现，请开启一个新对话。",
+    "Language server disconnected": "语言服务器连接已断开，应用将尝试自动恢复",
+    "Lost connection to the language server. Agent features may not work.": "与语言服务器的连接已断开，智能体功能可能无法正常工作。",
+    "Lost connection to the remote instance. Please wait a minute or refresh the page.": "与远程实例的连接已断开，请稍候片刻或刷新页面。",
+    "Language server crashed": "语言服务器意外崩溃，请查看日志或重启应用",
+    "Language server failed to start": "语言服务器启动失败，请检查安装完整性与日志",
+    "Failed to connect to language server": "无法连接到语言服务器，请稍候或重启应用",
+    "MCP error": "MCP 错误",
+    "MCP server error": "MCP 服务器错误",
+    "MCP server disconnected": "MCP 服务器连接已断开",
+    "MCP server failed to start": "MCP 服务器启动失败，请检查命令路径、环境变量与日志",
+    "MCP Configuration Error:": "MCP 配置错误：",
+    "MCP Install Error:": "MCP 安装错误：",
+    "MCP Authentication Error:": "MCP 认证错误：",
+    "MCP Restart Error:": "MCP 重启错误：",
+    "Error fetching MCP prompt": "获取 MCP 提示词失败",
+    "Failed to load MCP tools": "加载 MCP 工具列表失败，请检查对应服务器状态",
+    "Plugin Operation Error:": "插件操作错误：",
+    "Encountered an error while running the plugin.": "运行插件时发生错误。",
+    "Couldn't load the suggested plugin.": "无法加载推荐的插件。",
+    "Failed to determine plugin install directory": "无法确定插件安装目录",
+    "Tool execution failed": "工具执行失败",
+    "Command failed": "命令执行失败",
+    "Command timed out": "命令执行超时",
+    "Setup script failed.": "初始化脚本执行失败。",
+    "Not Found": "未找到（Not Found）",
+    "File not found": "未找到指定文件",
+    "Directory not found": "未找到指定目录",
+    "Task not found": "未找到指定任务",
+    "Method not found": "未找到指定方法（Method not found）",
+    "Path does not exist": "指定路径不存在",
+    "Invalid path": "路径格式无效",
+    "File too large": "文件体积超出限制",
+    "Unsupported file type": "不支持的文件类型",
+    "Blocked: file type not allowed": "已拦截：不允许此文件类型",
+    "Upload failed": "文件上传失败，请检查文件权限与大小限制",
+    "Download failed": "下载失败，请检查网络连接与目标目录写入权限",
+    "Failed to save": "保存失败，请检查磁盘空间或文件写入权限",
+    "Your changes were not saved. Please try again.": "你的更改未能保存，请重试。",
+    "Failed to load": "加载失败，请重试",
+    "Failed to copy": "复制失败",
+    "Failed to read file": "读取文件失败",
+    "Failed to read file content": "读取文件内容失败",
+    "Failed to edit": "编辑失败",
+    "Error while editing": "编辑时发生错误",
+    "Error while viewing": "查看时发生错误",
+    "Error while reading notebook": "读取笔记本文件时出错",
+    "Error while editing notebook": "编辑笔记本文件时出错",
+    "Failed to parse settings. Fix and restart.": "设置文件解析失败，请修复语法错误后重启应用。",
+    "Failed to create terminal": "创建终端失败",
+    "Failed to create worktree": "创建 Worktree 失败",
+    "Failed to create automation.": "创建自动化任务失败。",
+    "Failed to create remote project": "创建远程项目失败",
+    "Failed to clone project locally": "本地克隆项目失败",
+    "Failed to start conversation": "开启对话失败",
+    "Failed to stop conversation": "停止对话失败",
+    "Failed to stop agent": "停止智能体失败",
+    "Failed to delete conversation": "删除对话失败",
+    "Failed to rename conversation": "重命名对话失败",
+    "Failed to fork conversation": "分支对话失败",
+    "Failed to revert conversation": "回退对话失败",
+    "Failed to send queued message": "发送排队消息失败",
+    "Failed to start side question": "发起侧问失败",
+    "Failed to send side question": "发送侧问消息失败",
+    "Failed to delete side question": "删除侧问失败",
+    "Failed to fetch diffs": "获取 Diff 差异失败",
+    "Failed to load some diffs": "部分 Diff 差异加载失败",
+    "Failed to load comments": "加载评论失败",
+    "Failed to load image": "加载图片失败",
+    "Failed to load resources": "加载资源失败",
+    "Failed to load shared conversation": "加载分享对话失败",
+    "Failed to Commit": "提交（Commit）失败",
+    "Failed to Amend": "修订提交（Amend）失败",
+    "Failed to Push": "推送（Push）失败",
+    "Failed to Generate Commit Message": "自动生成 Commit 说明失败",
+    "Failed to continue": "继续执行失败",
+    "Failed to proceed": "执行失败",
+    "Failed to render diagram": "渲染图表失败",
+    "Failed to render math": "渲染数学公式失败",
+    "Render failed": "渲染失败",
+    "Error rendering playback": "渲染回放时出错",
+    "Error loading Browser recording": "加载浏览器录屏失败",
+    "Unable to load PDF:": "无法加载 PDF：",
+    "Invalid Media": "无效媒体文件",
+    "Invalid embed:": "无效嵌入内容：",
+    "Invalid JSON": "JSON 格式无效，请检查语法错误",
+    "Invalid configuration": "配置无效，请检查参数格式",
+    "Couldn't load your SSH hosts": "无法加载 SSH 主机列表",
+    "Couldn't load your SSH hosts. You can still type one.": "无法加载 SSH 主机列表，你仍可手动输入主机地址。",
+    "Couldn't load message": "无法加载消息",
+    "Couldn't edit queued message": "无法编辑排队中的消息",
+    "Couldn't delete your data. Try again.": "删除数据失败，请重试。",
+    "Couldn't mark conversations as read": "无法将对话标记为已读",
+    "Couldn't switch accounts:": "切换账号失败：",
+    "Couldn't start the coordinator:": "启动协调器失败：",
+    "An error occurred while submitting your feedback. Please try again.": "提交反馈时发生错误，请重试。",
+    "The conversation could not be loaded because its data was not found.": "无法加载该对话，未找到对应数据。",
+    "Browser connection failed": "内置浏览器连接失败，请重试或重启应用",
+    "Page failed to load": "页面加载失败，请检查网址与网络连接",
+    "This page isn’t working": "此页面无法正常工作",
+    "This site can’t be reached": "无法访问此网站",
+    "Your connection is not private": "你的连接不是私密连接",
+    "Read URL rejected": "读取 URL 请求已被拒绝",
+    "Manually Rejected": "已手动拒绝",
+    "Expired · Action not taken": "已过期 · 未执行操作",
+    "Certificate error": "SSL/TLS 证书校验失败，连接可能不安全",
+    "Microphone access denied": "麦克风权限被拒绝，请在系统隐私设置中允许 Antigravity 使用麦克风",
+    "Microphone problem": "麦克风异常",
+    "Microphone silent": "未检测到麦克风声音",
+    "Voice dictation unavailable": "语音听写不可用",
+    "Fork warning": "分支警告",
+    "Workspace setup warning": "工作区初始化警告",
+    "This cannot be undone.": "此操作不可撤销。",
+    "Running processes are killed. This cannot be undone.": "正在运行的进程将被终止，此操作不可撤销。",
+    "Are you sure you want to delete this conversation? This action cannot be undone.": "确定要删除此对话吗？此操作不可撤销。",
+    "Are you sure you want to delete this side question? This action cannot be undone.": "确定要删除此侧问吗？此操作不可撤销。",
+    "Dismiss error": "关闭报错",
+    "Unknown error.": "未知错误。",
+    "Unknown execution error": "未知执行错误",
+    "Error occurred during import.": "导入过程中发生错误。",
+    "Settings Unavailable": "设置暂不可用",
+    "Verification required": "需要验证账号",
+    "Plan upgrade required": "需要升级套餐",
+    "Project required": "需要选择项目",
+    "License required": "需要选择许可证",
+    "A Google Cloud project is required to use Antigravity.": "使用 Antigravity 需要关联一个 Google Cloud 项目。",
+    "A license or project selection is required to use Antigravity.": "使用 Antigravity 需要选择许可证或 Google Cloud 项目。",
+    "This error is likely temporary. You can prompt the model to try again after some time.": "此错误很可能是暂时性的，稍后可让模型重试。",
+    "No models are available for your current project or account. Please check your project settings and IAM permissions.": "当前项目或账号下没有可用模型，请检查项目设置与 IAM 权限。",
+    "Select Model to Send Message": "请先选择模型再发送消息",
+    "Select a model using the model selector in the input box": "请通过输入框中的模型选择器选择一个模型",
+    "Your quota for this model is running low.": "当前模型的剩余配额即将耗尽。",
+    "Your AI credits balance is too low to continue.": "你的 AI 额度余额不足，无法继续。",
+    "Remote agents are busy": "远程智能体服务当前繁忙",
+    "Daily environment time used": "今日远程环境运行时长已用尽",
+    "Auto-assignment not configured": "尚未配置许可证自动分配",
+    "Failed to inspect license for this project": "检查此项目的许可证信息失败",
+    "There was an unexpected issue setting up your account.": "配置账号时发生意外错误。",
+    "We apologize for the inconvenience. Please try again later.": "非常抱歉带来不便，请稍后重试。",
+    "Please verify your account, then sign in again to continue. Learn more by visiting our": "请先验证你的账号，然后重新登录以继续使用。了解更多请访问我们的",
+    "This Google Cloud project is not supported. Input a different project, or sign in with another account.": "不支持此 Google Cloud 项目。请输入其他项目，或切换其他账号登录。",
+    "To use the agent, please login": "请先登录账号以使用智能体",
+    "Log in to use the agent": "登录以使用智能体",
+    "Authentication Required": "需要身份认证",
+    "Please sign in using the Antigravity sidebar panel to view this page.": "请在 Antigravity 侧边栏面板中登录账号以查看此页面。",
+    "Authorization code sign-in is unavailable in this version.": "当前版本不支持授权码登录方式。",
+    "Authorization code was rejected. Paste a fresh code and try again.": "授权码已被拒绝，请重新获取并粘贴最新的授权码后重试。",
+    "Sign-in didn't finish. Try again.": "登录未能完成，请重试。",
+    "Account connection was not completed.": "账号连接未完成。",
+    "Authentication required for this GitHub host.": "此 GitHub 主机需要身份认证。",
+    "Plugin operations are not supported in this environment.": "当前运行环境不支持插件操作。",
+    "Plugin update required": "需要更新插件",
+    "The suggested plugin isn't in the marketplace.": "推荐的插件不在插件市场中。",
+    "This plugin was force disabled.": "此插件已被强制禁用。",
+    "Failed to load plugins": "加载插件列表失败",
+    "Failed to load plugins. Please try again.": "加载插件列表失败，请重试。",
+    "Failed to load more plugins. Please try again.": "加载更多插件失败，请重试。",
+    "Failed to load plugin. Please try again.": "加载插件详情失败，请重试。",
+    "Failed to add plugin.": "添加插件失败。",
+    "Failed to add plugin. Please try again.": "添加插件失败，请重试。",
+    "Failed to delete plugin.": "删除插件失败。",
+    "Failed to delete plugin. Please try again.": "删除插件失败，请重试。",
+    "Failed to toggle plugin. Please try again.": "切换插件启用状态失败，请重试。",
+    "Failed to determine plugin ID": "无法识别插件 ID",
+    "Failed to load marketplace bundles. Please try again.": "加载插件市场合集包失败，请重试。",
+    "Failed to load bundle. Please try again.": "加载合集包失败，请重试。",
+    "Failed to add bundle.": "添加合集包失败。",
+    "Failed to add bundle. Please try again.": "添加合集包失败，请重试。",
+    "Failed to update the bundle.": "更新合集包失败。",
+    "Failed to update the bundle. Please try again.": "更新合集包失败，请重试。",
+    "Failed to resolve permissions. Please try again.": "解析插件权限失败，请重试。",
+    "Failed to update permissions. Please try again.": "更新权限设置失败，请重试。",
+    "Please fill out all required argument values before continuing.": "请先填写所有必填参数后再继续。",
+    "Please fill out all required values to continue.": "请填写所有必填项后再继续。",
+    "Could not apply the selected permissions.": "无法应用所选权限设置。",
+    "Could not load the app view:": "无法加载应用视图：",
+    "Could not load": "加载失败",
+    "Failed to list logs in modal": "获取日志列表失败",
+    "Process exited with an error": "进程因发生错误而退出",
+    "1 MCP server failed to start": "1 个 MCP 服务器启动失败",
+    "Configuration parameters are required before this server can be started": "此服务器需要先完成参数配置才能启动",
+    "This MCP server can no longer be configured.": "此 MCP 服务器已不支持修改配置。",
+    "Blocked by organization policy": "已被组织策略拦截",
+    "Disabled by organization policy": "已被组织策略禁用",
+    "Could not determine MCP config file path": "无法确定 MCP 配置文件路径",
+    "Could not determine MCP config file path. Please check your home directory settings.": "无法确定 MCP 配置文件路径，请检查用户主目录设置。",
+    "No method available to open MCP config file": "当前环境无法直接打开 MCP 配置文件",
+    "Failed to open MCP config file": "打开 MCP 配置文件失败",
+    "Could not read MCP config file": "读取 MCP 配置文件失败",
+    "Error starting sign-in: this host can't start it": "启动登录失败：当前宿主机不支持发起该登录流程",
+    "Failed to fetch available MCP servers:": "获取可用 MCP 服务器列表失败：",
+    "Error while running MCP tool": "运行 MCP 工具时发生错误",
+    "A customization failed to load": "有 1 项自定义配置加载失败",
+    "Failed to load your customizations. Please try again.": "加载你的自定义配置失败，请重试。",
+    "Customization token budget exceeded. Large customizations are excluded from context.": "已超出自定义配置 Token 预算，体积较大的配置已从上下文中排除。",
+    "Rules and customization token budgets exceeded. Large rules are demoted to path pointers and large customizations are excluded from context.": "规则与自定义配置均超出 Token 预算，较大规则已降级为路径引用，较大配置已从上下文中排除。",
+    "Rules token budget exceeded. Large rules are demoted to path pointers.": "已超出规则 Token 预算，较大的规则已降级为路径引用。",
+    "Skill deletion is not available.": "当前环境不支持删除技能。",
+    "Failed to delete skill.": "删除技能失败。",
+    "Failed to delete skill. Please try again.": "删除技能失败，请重试。",
+    "Failed to download Firebase skill.": "下载 Firebase 技能失败。",
+    "Download feature is not available.": "下载功能当前不可用。",
+    "Failed to list custom agents": "获取自定义智能体列表失败",
+    "Agent data is not available": "智能体数据暂不可用",
+    "Command is required": "命令不能为空",
+    "Must be positive": "必须为正数",
+    "Hook with this name already exists": "已存在同名的 Hook",
+    "Failed to load hooks.json:": "加载 hooks.json 失败：",
+    "Failed to read hooks.json:": "读取 hooks.json 失败：",
+    "Failed to save hooks.json:": "保存 hooks.json 失败：",
+    "Failed to write hooks.json:": "写入 hooks.json 失败：",
+    "Permissions cannot be changed while the agent is running": "智能体运行期间无法修改权限设置",
+    "Model cannot be changed while the agent is running": "智能体运行期间无法切换模型",
+    "Credentials expiring soon. Refresh credentials to keep this automation running": "凭据即将过期，请及时刷新凭据以保持此自动化任务持续运行",
+    "Credentials expired. This automation will not run until credentials are refreshed": "凭据已过期，刷新凭据前此自动化任务将无法运行",
+    "Sidecar error": "Sidecar 运行出错",
+    "This sidecar failed to start.": "此 Sidecar 启动失败。",
+    "Sidecar feature is not available.": "Sidecar 功能当前不可用。",
+    "Failed to save changes.": "保存更改失败。",
+    "Failed to fetch events": "获取事件列表失败",
+    "Could not start.": "无法启动。",
+    "Failed to load trajectory": "加载执行轨迹失败",
+    "No trajectory found in response": "响应中未找到执行轨迹数据",
+    "Run command step not found": "未找到对应的命令执行步骤",
+    "Invalid CEL": "CEL 语法无效",
+    "Incompatible event type": "事件类型不兼容",
+    "Missing required field": "缺少必填字段",
+    "Unbalanced parentheses or brackets": "括号或方括号未成对闭合",
+    "Unclosed string literal": "字符串字面量未闭合",
+    "Use \"==\" for equality comparison instead of \"=\"": "请使用 \"==\" 进行相等比较，而不是 \"=\"",
+    "Use \"&&\", \"||\", and \"!\" instead of \"and\", \"or\", or \"not\"": "请使用 \"&&\"、\"||\" 和 \"!\"，而不是 \"and\"、\"or\" 或 \"not\"",
+    "Empty \"in []\" list literal is not allowed": "不允许使用空的 \"in []\" 列表",
+    "in_mdb() requires a principal and an MDB group name": "in_mdb() 需要传入主体与 MDB 组名称",
+    "in_mdb() requires a non-empty MDB group name": "in_mdb() 需要非空的 MDB 组名称",
+    "Incomplete operator at end of expression": "表达式末尾存在不完整的运算符",
+    "Unexpected leading binary operator": "表达式开头出现意外的二元运算符",
+    "Combined event_type clauses share no compatible event type": "组合的 event_type 条件没有共同兼容的事件类型",
+    "Combined filter clauses share no compatible event type": "组合的筛选条件没有共同兼容的事件类型",
+    "Selected event types conflict with event_type in CEL filter": "所选事件类型与 CEL 筛选条件中的 event_type 存在冲突",
+    "Top-level \"||\" cannot mix different indexed dimensions across branches; every branch of \"||\" must constrain principal roles or the same resource dimension, or combine them with \"&&\"": "顶层 \"||\" 的各个分支不能混用不同的索引维度；每个 \"||\" 分支都必须限定主体角色或同一资源维度，或者使用 \"&&\" 组合",
+    "Remote instance is unreachable": "无法连接到远程实例",
+    "You cannot sign out from Remote Control. Please sign out on your local application.": "无法在远程控制中退出登录，请在本地桌面应用中退出。",
+    "You are logged in using Application Default Credentials (ADC). To log out, undo any changes to ~/.gemini/config/config.json (or unset AGY_ADC_AUTH if launched from terminal) and restart the application.": "当前使用应用默认凭据（ADC）登录。如需退出，请还原 ~/.gemini/config/config.json 的修改（若从终端启动请取消设置 AGY_ADC_AUTH），然后重启应用。",
+    "You are logged in using environment credentials and cannot sign out from the application.": "当前使用环境变量凭据登录，无法在应用内退出登录。",
+    "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.": "此操作将永久删除你在远程智能体中的所有对话、项目、定时任务、已连接插件与设置，并立即停止正在运行的远程智能体，且不可撤销。桌面应用与 Google 账号中的数据不受影响，删除后仍可继续使用远程智能体。",
+    "The Hub sent an unexpected response.": "主控端（Hub）返回了意外响应。",
+    "A host can't contain spaces.": "主机地址不能包含空格。",
+    "Clone did not return a valid folder path.": "克隆操作未返回有效的文件夹路径。",
+    "Nothing is able to perform the update.": "当前没有可用的组件可以执行更新。",
+    "Timed out waiting for the update to be installed.": "等待安装更新超时。",
+    "Timed out waiting for the updated instance to load.": "等待更新后的实例加载超时。",
+    "Terminal sandbox is not supported in this environment": "当前环境不支持终端沙箱",
+    "Confirm the command is safe to run outside of the sandbox with full network and disk access.": "请确认此命令安全无害——它将在沙箱之外运行，并拥有完整的网络与磁盘访问权限。",
+    "Sandbox fetch redirect not followed": "沙箱网络请求未跟随重定向",
+    "Invalid loopback URL": "无效的本地回环（Loopback）URL",
+    "Stream transport error": "流式传输错误",
+    "Stream error": "流式连接错误",
+    "The agent has encountered an internal error.": "智能体遇到内部错误。",
+    "Agent encountered an internal error.": "智能体遇到内部错误。",
+    "Invalid tool call": "无效的工具调用",
+    "Error editing file": "编辑文件出错",
+    "Error viewing file": "查看文件出错",
+    "Error editing notebook": "编辑笔记本出错",
+    "Error reading notebook": "读取笔记本出错",
+    "Error while searching": "搜索时出错",
+    "Error while searching filesystem": "搜索文件系统时出错",
+    "Error while running command": "运行命令时出错",
+    "Error while semantic searching": "语义搜索时出错",
+    "Error while analyzing directory": "分析目录时出错",
+    "Error while searching the web": "网页搜索时出错",
+    "Error during tool execution": "工具执行期间出错",
+    "Too many concurrent tool calls": "并发工具调用数量过多",
+    "Failed to send": "发送失败",
+    "Couldn’t send. Try again.": "发送失败，请重试。",
+    "Failed to send user interaction": "发送交互确认失败",
+    "Failed to send command input": "发送命令输入失败",
+    "Failed to approve browser interaction": "批准浏览器交互失败",
+    "Failed to reject browser interaction": "拒绝浏览器交互失败",
+    "Confirmation required to execute this step": "执行此步骤需要你的确认",
+    "Waiting for tool permission approval — click Open in full conversation (↗) to approve": "正在等待工具权限审批——请点击「在完整对话中打开 (↗)」进行批准",
+    "This conversation is also open in another app. Sending messages from both may cause conflicts.": "此对话同时在其他应用中打开，两边同时发送消息可能会产生冲突。",
+    "This conversation is not on disk. Delete it to remove it from your sidebar.": "此对话在磁盘上已不存在，可将其删除以从侧边栏移除。",
+    "This side question isn't available in this conversation.": "此侧问在当前对话中不可用。",
+    "The main conversation's input isn't available right now.": "主对话输入框当前不可用。",
+    "Couldn't load older messages. Try again.": "加载历史消息失败，请重试。",
+    "Couldn't load older messages — retry": "加载历史消息失败 — 点击重试",
+    "Couldn't load older messages · Retry": "加载历史消息失败 · 重试",
+    "It was already sent or couldn't be removed from the queue.": "该消息已发出，或无法从队列中移除。",
+    "Cannot revert this message": "无法回退此消息",
+    "Cannot revert to a message that was cleared to save space": "无法回退到已被清理以节省空间的消息",
+    "Cannot revert a message sent while the agent was running": "无法回退智能体运行期间发送的消息",
+    "Cannot revert messages before or at the point where Best of N mode was triggered": "无法回退到触发 Best of N 模式之前或当时的消息",
+    "Cannot revert messages with artifact comments": "无法回退包含产物评论的消息",
+    "Cannot revert messages with file diff comments": "无法回退包含文件 Diff 评论的消息",
+    "Cannot revert messages with file comments": "无法回退包含文件评论的消息",
+    "Cannot reroll a turn that was cleared to save space": "无法重新生成已被清理以节省空间的轮次",
+    "Cannot start best-of-N mode while the agent is running": "智能体运行期间无法开启 Best of N 模式",
+    "Cannot start best-of-N mode: some subagents are still running.": "无法开启 Best of N 模式：仍有子智能体正在运行。",
+    "Cannot start best-of-N mode: background tasks are still running.": "无法开启 Best of N 模式：仍有后台任务正在运行。",
+    "Failed to start Best of N mode": "启动 Best of N 模式失败",
+    "Battle start failed": "对比模式启动失败",
+    "Best of N mode is not available": "Best of N 模式当前不可用",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "对比模式进行中无法转为新对话，请先结束对比",
+    "Cannot continue a subagent's side question as a new conversation": "无法将子智能体的侧问继续为新对话",
+    "Cannot continue as a new conversation while side question is running": "侧问运行期间无法转为新对话",
+    "Could not create project": "创建项目失败",
+    "Could not create Cog workspace": "创建 Cog 工作区失败",
+    "A project with this name already exists.": "已存在同名项目。",
+    "Project already exists": "项目已存在",
+    "A group with this name already exists.": "已存在同名分组。",
+    "A folder in this project could not be loaded because its location is invalid.": "此项目中有一个文件夹因路径无效而无法加载。",
+    "Cannot parse folder URI.": "无法解析文件夹 URI。",
+    "Failed to resolve folder": "解析文件夹路径失败",
+    "Failed to create folder. Please try again.": "创建文件夹失败，请重试。",
+    "Failed to unarchive local project": "取消归档本地项目失败",
+    "Failed to create CitC clone workspace": "创建 CitC 克隆工作区失败",
+    "Failed to create new workspace": "创建新工作区失败",
+    "Workspace URI not found": "未找到工作区 URI",
+    "No project selected or project management not available.": "未选择项目或项目管理功能不可用。",
+    "Couldn't create the agent. Try again.": "创建智能体失败，请重试。",
+    "Couldn't create the coordinator. Try again.": "创建协调器失败，请重试。",
+    "Couldn't load branches": "加载分支列表失败",
+    "Cannot save a branch without a folder": "未关联文件夹时无法保存分支",
+    "Couldn't search files": "搜索文件失败",
+    "Failed to reveal file in native file manager": "在系统文件管理器中定位文件失败",
+    "Commit message cannot be empty": "提交说明（Commit Message）不能为空",
+    "Resolve conflicts first": "请先解决代码冲突",
+    "No changes to amend": "没有可修订（Amend）的更改",
+    "No commit to amend": "没有可修订（Amend）的提交",
+    "No remote configured": "尚未配置远程仓库",
+    "No commits to push": "没有需要推送的提交",
+    "Not on a branch": "当前未处于任何分支上",
+    "Timed out waiting for commit message generation": "自动生成 Commit 说明超时",
+    "Failed to load diff.": "加载 Diff 差异失败。",
+    "Failed to load diff contents.": "加载 Diff 内容失败。",
+    "Diff contents are no longer available.": "Diff 内容已不可用。",
+    "Directory not shown": "未显示此目录",
+    "Artifact not found": "未找到对应产物",
+    "Failed to export artifact": "导出产物失败",
+    "Failed to upload HTML artifact to Drive": "上传 HTML 产物到 Google Drive 失败",
+    "Failed to submit comment. Please try again.": "提交评论失败，请重试。",
+    "Failed to attach file": "附加文件失败",
+    "Failed to process image": "处理图片失败",
+    "Failed to load media": "加载媒体文件失败",
+    "Media upload failed after 3 attempts.": "媒体文件上传重试 3 次后仍失败。",
+    "Image rendering blocked (strict mode enabled)": "图片渲染已被拦截（已开启严格模式）",
+    "Inline PDF preview is not available in this environment.": "当前环境不支持内联 PDF 预览。",
+    "Unable to resolve audio source URL": "无法解析音频源 URL",
+    "View could not be opened": "无法打开该视图",
+    "Invalid notebook JSON.": "笔记本 JSON 格式无效。",
+    "No notebook cells were found.": "未找到任何笔记本单元格。",
+    "This notebook has no renderable cells.": "此笔记本没有可渲染的单元格。",
+    "Notebook execution not implemented": "暂不支持直接执行笔记本",
+    "⚠️ Failed to render LaTeX:": "⚠️ LaTeX 数学公式渲染失败：",
+    "⚠️ Failed to render Mermaid diagram:": "⚠️ Mermaid 图表渲染失败：",
+    "Mermaid rendering error:": "Mermaid 图表渲染错误：",
+    "This page is blocked in the built-in browser by your organization's Context-Aware Access policy.": "此页面因你所在组织的上下文感知访问（CAA）策略而在内置浏览器中被拦截。",
+    "Couldn't clear browsing data. Try again.": "清除浏览数据失败，请重试。",
+    "Couldn't load cookies.": "加载 Cookie 失败。",
+    "Could not clear site data for": "无法清除以下站点的网站数据：",
+    "Couldn't delete cookies for": "无法删除以下站点的 Cookie：",
+    "Browser Configuration Required": "需要配置浏览器",
+    "Remote Debugging Required": "需要开启远程调试",
+    "An error occurred while checking the port. Please try again.": "检测端口时发生错误，请重试。",
+    "Validation failed. Please verify requirements and try again.": "校验失败，请检查配置要求后重试。",
+    "Validation timed out.": "校验超时。",
+    "This field is required": "此项为必填项",
+    "Invalid regex pattern in schema": "Schema 中的正则表达式无效",
+    "Could not reach GitHub to validate the token. Check your connection.": "无法连接 GitHub 验证 Token，请检查网络连接。",
+    "Invalid GitHub token. Please check the token and try again.": "GitHub Token 无效，请检查后重试。",
+    "Could not determine the GitHub username for this token.": "无法获取该 Token 对应的 GitHub 用户名。",
+    "Failed to load token from ~/.env": "从 ~/.env 加载 Token 失败",
+    "Failed to validate the saved GitHub token.": "验证已保存的 GitHub Token 失败。",
+    "Failed to save token to ~/.env": "保存 Token 到 ~/.env 失败",
+    "Couldn't load Google Drive link title": "无法加载 Google Drive 链接标题",
+    "You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.": "你没有此 Google Drive 文件的访问权限，因此无法获取标题，已保留原始链接。",
+    "Timed out fetching the Google Drive file's title. The link was kept as-is.": "获取 Google Drive 文件标题超时，已保留原始链接。",
+    "Couldn't fetch the Google Drive file's title. The link was kept as-is.": "无法获取 Google Drive 文件标题，已保留原始链接。",
+    "Google Picker API failed to initialize": "Google Picker API 初始化失败",
+    "Failed to load Google Picker module": "加载 Google Picker 模块失败",
+    "Google API client (gapi) failed to initialize": "Google API 客户端（gapi）初始化失败",
+    "Microphone access is blocked by your operating system. Grant microphone permission in System Settings and try again.": "操作系统已阻止麦克风访问权限。请在系统设置中授权麦克风权限后重试。",
+    "No microphone was found on this machine. Connect or enable an input device and try again.": "未在此设备上检测到麦克风。请连接或启用输入设备后重试。",
+    "Microphone capture failed.": "麦克风采集失败。",
+    "Host microphone server is unavailable": "宿主机麦克风服务不可用",
+    "Timed out waiting for host microphone server ready": "等待宿主机麦克风服务就绪超时",
+    "Failed to connect to host microphone server": "连接宿主机麦克风服务失败",
+    "Check that the microphone is unmuted and the right input device is selected.": "请检查麦克风未静音，并确认已选择正确的输入设备。",
+    "Audio transcription session timed out waiting for ready": "音频转写会话等待就绪超时",
+    "Voice recording is unavailable while the Chief of Staff mic is on": "首席幕僚语音麦克风开启期间无法使用语音录制",
+    "Agent sound playback blocked.": "智能体提示音播放被阻止。",
+    "Failed to play agent sound.": "播放智能体提示音失败。",
+    "Screen locked: agents can't use this Mac until you unlock it": "屏幕已锁定：解锁此 Mac 后智能体才能继续操作",
+    "Live preview unavailable": "实时预览不可用",
+    "This app is not allowed in previews.": "策略禁止在预览中显示此应用。",
+    "This page is not allowed in previews.": "策略禁止在预览中显示此页面。",
+    "Password Prompt Blocked": "已拦截密码输入提示",
+    "Password prompt blocked to prevent a Chrome Password Alert reset.": "已拦截密码输入提示，以防触发 Chrome Password Alert 强制重置密码。",
+    "Entering your corp password in the web terminal triggers a Chrome Password Alert (Watchword) forced password reset, so this prompt was automatically cancelled.": "在网页终端输入企业密码会触发 Chrome Password Alert 强制密码重置，因此已自动取消此次输入提示。",
+    "Screenshot must be under 10 MB": "截图文件大小必须小于 10 MB",
+    "Attaching logs requires an email address": "附加诊断日志需要填写电子邮箱地址",
+    "Please provide a more detailed description (at least 10 characters).": "请提供更详细的问题描述（至少 10 个字符）。",
+    "Please provide more detailed steps to reproduce (at least 5 characters).": "请提供更详细的复现步骤（至少 5 个字符）。",
+    "CitC workspace paths cannot be used as a browser download directory": "CitC 工作区路径不能用作浏览器下载目录",
+    "Failed to toggle fullscreen mode": "切换全屏模式失败",
+    "Comments unavailable at this screen size": "当前屏幕尺寸下无法显示评论",
+    "Search failed": "搜索失败",
+    "Unknown search error": "未知搜索错误"
+  },
+  "regex": [
+    {
+      "pattern": "^Request failed with status (\\d+):\\s*(.+)$",
+      "replace": "请求失败（HTTP $1）：$2"
+    },
+    {
+      "pattern": "^Request failed with status code (\\d+)$",
+      "replace": "请求失败（HTTP 状态码 $1）"
+    },
+    {
+      "pattern": "^HTTP (\\d{3})\\s*:?\\s*(.+)$",
+      "replace": "HTTP $1 错误：$2"
+    },
+    {
+      "pattern": "^Error:\\s*(.+)$",
+      "replace": "错误：$1"
+    },
+    {
+      "pattern": "^Failed to connect to (.+?):\\s*(.+)$",
+      "replace": "无法连接到 $1：$2"
+    },
+    {
+      "pattern": "^Failed to start (.+?):\\s*(.+)$",
+      "replace": "启动 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to load (.+?):\\s*(.+)$",
+      "replace": "加载 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to save (.+?):\\s*(.+)$",
+      "replace": "保存 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to read (.+?):\\s*(.+)$",
+      "replace": "读取 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to write (.+?):\\s*(.+)$",
+      "replace": "写入 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to delete (.+?):\\s*(.+)$",
+      "replace": "删除 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to install (.+?):\\s*(.+)$",
+      "replace": "安装 $1 失败：$2"
+    },
+    {
+      "pattern": "^Unable to connect to (.+)$",
+      "replace": "无法连接到 $1"
+    },
+    {
+      "pattern": "^Timed out after (\\d+)\\s*(ms|s|seconds?|minutes?)$",
+      "replace": "操作超时（已等待 $1 $2）"
+    },
+    {
+      "pattern": "^Rate limit exceeded\\. Try again in (.+)\\.?$",
+      "replace": "已触发速率限制，请在 $1 后重试。"
+    },
+    {
+      "pattern": "^Quota exceeded\\. Resets in (.+)\\.?$",
+      "replace": "配额已用尽，将于 $1 后重置。"
+    },
+    {
+      "pattern": "^Process exited with code (-?\\d+)$",
+      "replace": "进程异常退出（退出码 $1）"
+    },
+    {
+      "pattern": "^Command exited with code (-?\\d+)$",
+      "replace": "命令执行失败（退出码 $1）"
+    },
+    {
+      "pattern": "^Permission denied:\\s*(.+)$",
+      "replace": "权限不足：$1"
+    },
+    {
+      "pattern": "^Not found:\\s*(.+)$",
+      "replace": "未找到：$1"
+    },
+    {
+      "pattern": "^MCP server \"?([^\"]+)\"? failed(?: to start)?:\\s*(.+)$",
+      "replace": "MCP 服务器「$1」启动/运行失败：$2"
+    },
+    {
+      "pattern": "^(\\d+) MCP servers failed to start$",
+      "replace": "$1 个 MCP 服务器启动失败"
+    },
+    {
+      "pattern": "^The MCP server \"(.+?)\" from plugin \"(.+?)\" failed to start\\.$",
+      "replace": "来自插件「$2」的 MCP 服务器「$1」启动失败。"
+    },
+    {
+      "pattern": "^The MCP server \"(.+?)\" failed to start\\.$",
+      "replace": "MCP 服务器「$1」启动失败。"
+    },
+    {
+      "pattern": "^MCP server (.+?) requires authentication: sign in to \"(.+?)\" in the Accounts section of plugin \"(.+?)\"$",
+      "replace": "MCP 服务器「$1」需要身份认证：请在插件「$3」的账号管理中登录「$2」"
+    },
+    {
+      "pattern": "^MCP server (.+?) requires authentication$",
+      "replace": "MCP 服务器「$1」需要身份认证"
+    },
+    {
+      "pattern": "^Added MCP server \"(.+?)\", but it failed to start:\\s*(.+)$",
+      "replace": "已添加 MCP 服务器「$1」，但启动失败：$2"
+    },
+    {
+      "pattern": "^MCP server \"(.+?)\" does not have a remote configuration\\.$",
+      "replace": "MCP 服务器「$1」没有远程配置。"
+    },
+    {
+      "pattern": "^MCP server \"(.+?)\" does not have a supported configuration\\.$",
+      "replace": "MCP 服务器「$1」不包含受支持的配置格式。"
+    },
+    {
+      "pattern": "^No installation command found for MCP server \"(.+?)\"\\.$",
+      "replace": "未找到 MCP 服务器「$1」的安装命令。"
+    },
+    {
+      "pattern": "^MCP server \"(.+?)\" does not have any installation commands\\.$",
+      "replace": "MCP 服务器「$1」未提供任何安装命令。"
+    },
+    {
+      "pattern": "^MCP server \"(.+?)\" not found in the store\\.$",
+      "replace": "商店中未找到 MCP 服务器「$1」。"
+    },
+    {
+      "pattern": "^Server \"(.+?)\" not found in config$",
+      "replace": "配置文件中未找到服务器「$1」"
+    },
+    {
+      "pattern": "^Error signing in to MCP server:\\s*(.+)$",
+      "replace": "登录 MCP 服务器失败：$1"
+    },
+    {
+      "pattern": "^Error starting sign-in:\\s*(.+)$",
+      "replace": "启动登录流程失败：$1"
+    },
+    {
+      "pattern": "^Error submitting auth code:\\s*(.+)$",
+      "replace": "提交授权码失败：$1"
+    },
+    {
+      "pattern": "^Error disconnecting MCP server:\\s*(.+)$",
+      "replace": "断开 MCP 服务器连接失败：$1"
+    },
+    {
+      "pattern": "^Error installing MCP server:\\s*(.+)$",
+      "replace": "安装 MCP 服务器失败：$1"
+    },
+    {
+      "pattern": "^Error toggling MCP server:\\s*(.+)$",
+      "replace": "切换 MCP 服务器状态失败：$1"
+    },
+    {
+      "pattern": "^Error deleting MCP server:\\s*(.+)$",
+      "replace": "删除 MCP 服务器失败：$1"
+    },
+    {
+      "pattern": "^Error restarting MCP server:\\s*(.+)$",
+      "replace": "重启 MCP 服务器失败：$1"
+    },
+    {
+      "pattern": "^Error toggling tool:\\s*(.+)$",
+      "replace": "切换工具状态失败：$1"
+    },
+    {
+      "pattern": "^Error refreshing MCP servers:\\s*(.+)$",
+      "replace": "刷新 MCP 服务器列表失败：$1"
+    },
+    {
+      "pattern": "^Error restarting (.+?):\\s*(.+)$",
+      "replace": "重启 $1 失败：$2"
+    },
+    {
+      "pattern": "^MCP error:\\s*(.+)$",
+      "replace": "MCP 错误：$1"
+    },
+    {
+      "pattern": "^OAuth sign-in URL is not available for provider:\\s*(.+)$",
+      "replace": "无法获取服务商「$1」的 OAuth 登录链接"
+    },
+    {
+      "pattern": "^Failed to enable plugin (.+)$",
+      "replace": "启用插件「$1」失败"
+    },
+    {
+      "pattern": "^Failed to toggle plugin:\\s*(.+)$",
+      "replace": "切换插件状态失败：$1"
+    },
+    {
+      "pattern": "^Failed to remove plugin:\\s*(.+)$",
+      "replace": "移除插件失败：$1"
+    },
+    {
+      "pattern": "^Failed to update agent:\\s*(.+)$",
+      "replace": "更新智能体失败：$1"
+    },
+    {
+      "pattern": "^Failed to remove agent:\\s*(.+)$",
+      "replace": "移除智能体失败：$1"
+    },
+    {
+      "pattern": "^Error updating agent:\\s*(.+)$",
+      "replace": "更新智能体失败：$1"
+    },
+    {
+      "pattern": "^Couldn't load apps:\\s*(.+)$",
+      "replace": "加载已连接应用失败：$1"
+    },
+    {
+      "pattern": "^Couldn't disconnect (.+?):\\s*(.+)$",
+      "replace": "断开「$1」连接失败：$2"
+    },
+    {
+      "pattern": "^Install folder \"(.+?)\" is already in use$",
+      "replace": "安装目录「$1」已被占用"
+    },
+    {
+      "pattern": "^Please fill in all required fields:\\s*(.+)$",
+      "replace": "请填写所有必填字段：$1"
+    },
+    {
+      "pattern": "^Blocked:\\s*(.+)$",
+      "replace": "已拦截：$1"
+    },
+    {
+      "pattern": "^(\\d+) customizations failed to load$",
+      "replace": "有 $1 项自定义配置加载失败"
+    },
+    {
+      "pattern": "^@(.+?) is currently unavailable$",
+      "replace": "@$1 当前不可用"
+    },
+    {
+      "pattern": "^Unable to search @(.+)$",
+      "replace": "无法搜索 @$1"
+    },
+    {
+      "pattern": "^Credentials expire in (.+)\\. Refresh credentials to keep this automation running$",
+      "replace": "凭据将在 $1 后过期，请及时刷新凭据以保持此自动化任务持续运行"
+    },
+    {
+      "pattern": "^Failed to start \"(.+?)\"\\.?$",
+      "replace": "启动「$1」失败。"
+    },
+    {
+      "pattern": "^Failed to update \"(.+?)\"\\.?$",
+      "replace": "更新「$1」失败。"
+    },
+    {
+      "pattern": "^Failed to save \"(.+?)\"\\.?$",
+      "replace": "保存「$1」失败。"
+    },
+    {
+      "pattern": "^Failed to delete \"(.+?)\"\\.?$",
+      "replace": "删除「$1」失败。"
+    },
+    {
+      "pattern": "^Failed:\\s*(.+)$",
+      "replace": "失败：$1"
+    },
+    {
+      "pattern": "^An automation with the ID “(.+?)” already exists\\.$",
+      "replace": "ID 为「$1」的自动化任务已存在。"
+    },
+    {
+      "pattern": "^An automation with this name already exists on this computer\\. Run it remotely, or go back and rename it\\.$",
+      "replace": "本机已存在同名的自动化任务。请改为远程运行，或返回修改名称。"
+    },
+    {
+      "pattern": "^(.+?) is no longer available\\. Runs use (.+?) instead\\.$",
+      "replace": "模型 $1 已下线，运行将改用 $2。"
+    },
+    {
+      "pattern": "^(.+?) is no longer available\\. Runs will fail until you pick another model\\.$",
+      "replace": "模型 $1 已下线，在重新选择其他模型前，任务运行将会失败。"
+    },
+    {
+      "pattern": "^Task \"(.+?)\" not found\\.$",
+      "replace": "未找到任务「$1」。"
+    },
+    {
+      "pattern": "^\"(.+?)\" does not support standalone self matching; constrain (.+)$",
+      "replace": "「$1」不支持单独匹配 self，请限定 $2"
+    },
+    {
+      "pattern": "^Negated condition on \"(.+?)\" \\(\"!=\" or \"!\"\\) cannot be indexed up front; add a positive \"&&\" anchor on (.+)$",
+      "replace": "对「$1」取反（\"!=\" 或 \"!\"）无法预先建立索引，请使用 \"&&\" 添加一个正向锚定条件（$2）"
+    },
+    {
+      "pattern": "^Range or zero comparison on \"(.+?)\" cannot extract an exact index key; use \"==\" or \"in \\[\\.\\.\\.\\]\" with a positive value, or add a positive \"&&\" anchor on (.+)$",
+      "replace": "对「$1」的范围或零值比较无法提取精确索引键；请使用正向值的 \"==\" 或 \"in [...]\"，或用 \"&&\" 添加锚定条件（$2）"
+    },
+    {
+      "pattern": "^Substring or regex match on \"(.+?)\" cannot be indexed up front; use exact \"==\", \"in \\[\\.\\.\\.\\]\", or prefix matching, or add a positive \"&&\" anchor on (.+)$",
+      "replace": "对「$1」的子串或正则匹配无法预先建立索引；请改用精确 \"==\"、\"in [...]\" 或前缀匹配，或用 \"&&\" 添加锚定条件（$2）"
+    },
+    {
+      "pattern": "^Expression only constrains non-indexed fields; click a Target chip below or add a positive \"&&\" match on (.+)$",
+      "replace": "表达式仅限定了非索引字段；请点击下方的目标标签，或用 \"&&\" 添加正向匹配条件（$1）"
+    },
+    {
+      "pattern": "^\"(.+?)\" cannot be combined(.+?) because no event type supports both$",
+      "replace": "「$1」无法与$2组合，因为没有同时支持两者的事件类型"
+    },
+    {
+      "pattern": "^\"(.+?)\" cannot be combined(.+?) \\(only applies to (.+)\\)$",
+      "replace": "「$1」无法与$2组合（仅适用于 $3）"
+    },
+    {
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "replace": "所选事件类型（$1）没有共同兼容的目标字段"
+    },
+    {
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+)\\)$",
+      "replace": "该筛选条件不适用于 $1（仅支持 $2）"
+    },
+    {
+      "pattern": "^Filter only applies to (.+)$",
+      "replace": "该筛选条件仅适用于 $1"
+    },
+    {
+      "pattern": "^Your quota for (.+?) will reset on (.+?)\\. Switch to another available model to continue\\.$",
+      "replace": "你的 $1 配额将于 $2 重置。请切换至其他可用模型继续使用。"
+    },
+    {
+      "pattern": "^Your quota for (.+?) has been reached\\. Switch to another available model to continue\\.$",
+      "replace": "你的 $1 配额已用尽。请切换至其他可用模型继续使用。"
+    },
+    {
+      "pattern": "^You need at least (\\d+) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.(.*)$",
+      "replace": "至少需要 $1 点 AI 额度才能发送消息。如需立即继续使用 $2，请购买更多 AI 额度。$3"
+    },
+    {
+      "pattern": "^You need more AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.(.*)$",
+      "replace": "AI 额度不足，无法发送消息。如需立即继续使用 $1，请购买更多 AI 额度。$2"
+    },
+    {
+      "pattern": "^Your plan's baseline quota will refresh on (.+?)\\.$",
+      "replace": "你的套餐基础配额将于 $1 刷新。"
+    },
+    {
+      "pattern": "^Model unavailable, retrying in (\\d+)s(.*)$",
+      "replace": "模型暂不可用，将于 $1 秒后重试$2"
+    },
+    {
+      "pattern": "^Model unavailable, retrying(.*)$",
+      "replace": "模型暂不可用，正在重试$1"
+    },
+    {
+      "pattern": "^Sign-in failed:\\s*(.+)$",
+      "replace": "登录失败：$1"
+    },
+    {
+      "pattern": "^Further action is required to use (.+)$",
+      "replace": "使用 $1 前需完成进一步验证操作"
+    },
+    {
+      "pattern": "^Couldn't connect to ([^\\s]+)\\.\\s+(.+)$",
+      "replace": "无法连接到 $1：$2"
+    },
+    {
+      "pattern": "^Couldn't connect to ([^\\s]+)$",
+      "replace": "无法连接到 $1"
+    },
+    {
+      "pattern": "^Couldn't remove (.+?) from Recent$",
+      "replace": "无法从最近列表中移除 $1"
+    },
+    {
+      "pattern": "^HTTP ERROR (\\d+)$",
+      "replace": "HTTP 错误 $1"
+    },
+    {
+      "pattern": "^(.+?)’s server IP address could not be found\\.$",
+      "replace": "找不到 $1 的服务器 IP 地址（DNS 解析失败）。"
+    },
+    {
+      "pattern": "^(.+?) refused to connect\\.$",
+      "replace": "$1 拒绝了连接请求。"
+    },
+    {
+      "pattern": "^(.+?) could not find the requested page\\.$",
+      "replace": "$1 未找到请求的页面（404）。"
+    },
+    {
+      "pattern": "^(.+?) is currently unable to handle this request\\.$",
+      "replace": "$1 当前无法处理此请求。"
+    },
+    {
+      "pattern": "^Upstream proxy error: HTTP (\\d+):\\s*(.+)$",
+      "replace": "上游网关错误（HTTP $1）：$2"
+    },
+    {
+      "pattern": "^Upstream proxy error: HTTP (\\d+)$",
+      "replace": "上游网关错误（HTTP $1）"
+    },
+    {
+      "pattern": "^Upstream stream error: HTTP (\\d+)$",
+      "replace": "上游流式服务错误（HTTP $1）"
+    },
+    {
+      "pattern": "^Blocked navigation to \"(.+?)\"$",
+      "replace": "已拦截跳转到「$1」"
+    },
+    {
+      "pattern": "^Blocked popup to \"(.+?)\"$",
+      "replace": "已拦截弹窗跳转至「$1」"
+    },
+    {
+      "pattern": "^Blocked URL \"(.+?)\"$",
+      "replace": "已拦截访问 URL「$1」"
+    },
+    {
+      "pattern": "^Blocked origin \"(.+?)\"$",
+      "replace": "已拦截访问源站「$1」"
+    },
+    {
+      "pattern": "^Blocked popup navigation to unapproved domain:\\s*(.+)$",
+      "replace": "已拦截弹窗跳转到未批准域名：$1"
+    },
+    {
+      "pattern": "^Timed out \\((\\d+)ms\\)$",
+      "replace": "操作超时（$1ms）"
+    },
+    {
+      "pattern": "^Attachment error:\\s*(.+)$",
+      "replace": "附件错误：$1"
+    },
+    {
+      "pattern": "^Upload error:\\s*(.+)$",
+      "replace": "上传错误：$1"
+    },
+    {
+      "pattern": "^Side question failed:\\s*(.+)$",
+      "replace": "侧问执行失败：$1"
+    },
+    {
+      "pattern": "^Failed to send response:\\s*(.+)$",
+      "replace": "发送响应失败：$1"
+    },
+    {
+      "pattern": "^Failed to send interaction:\\s*(.+)$",
+      "replace": "发送交互操作失败：$1"
+    },
+    {
+      "pattern": "^Could not apply the selected permissions:\\s*(.+)$",
+      "replace": "无法应用所选权限：$1"
+    },
+    {
+      "pattern": "^Conflicts with your configured Ask permission:\\s*(.+)$",
+      "replace": "与你配置的「每次询问」权限策略冲突：$1"
+    },
+    {
+      "pattern": "^Cannot add folder: \"(.+?)\" is not a valid folder location\\.$",
+      "replace": "无法添加文件夹：「$1」不是有效的文件夹路径。"
+    },
+    {
+      "pattern": "^Failed to resolve folder:\\s*(.+)$",
+      "replace": "解析文件夹失败：$1"
+    },
+    {
+      "pattern": "^Could not open folder:\\s*(.+)$",
+      "replace": "无法打开文件夹：$1"
+    },
+    {
+      "pattern": "^Could not attach folder \"(.+?)\":\\s*(.+)$",
+      "replace": "无法附加文件夹「$1」：$2"
+    },
+    {
+      "pattern": "^Could not attach image:\\s*(.+)$",
+      "replace": "无法附加图片：$1"
+    },
+    {
+      "pattern": "^Could not read (.+?)\\.$",
+      "replace": "无法读取 $1。"
+    },
+    {
+      "pattern": "^File exceeds 262144 bytes \\((\\d+) bytes\\)$",
+      "replace": "文件大小超过 256 KB 上限（当前 $1 字节）"
+    },
+    {
+      "pattern": "^Failed to compress image to fit within (.+)$",
+      "replace": "无法将图片压缩至 $1 以内"
+    },
+    {
+      "pattern": "^A file already exists at (.+?)\\.$",
+      "replace": "路径 $1 处已存在同名文件。"
+    },
+    {
+      "pattern": "^Can’t create this path — “(.+?)” is a file, not a folder\\.$",
+      "replace": "无法创建此路径——「$1」是一个文件，而非文件夹。"
+    },
+    {
+      "pattern": "^“(.+?)” isn’t a valid folder name\\.$",
+      "replace": "「$1」不是有效的文件夹名称。"
+    },
+    {
+      "pattern": "^Failed to create directory (.+?):\\s*(.+)$",
+      "replace": "创建目录「$1」失败：$2"
+    },
+    {
+      "pattern": "^Failed to fetch directory contents:\\s*(.+)$",
+      "replace": "读取目录内容失败：$1"
+    },
+    {
+      "pattern": "^(\\d+) folders in this project could not be loaded because their locations are invalid\\.$",
+      "replace": "此项目中有 $1 个文件夹因路径无效而无法加载。"
+    },
+    {
+      "pattern": "^Failed to create project:\\s*(.+)$",
+      "replace": "创建项目失败：$1"
+    },
+    {
+      "pattern": "^Failed to unarchive project:\\s*(.+)$",
+      "replace": "取消归档项目失败：$1"
+    },
+    {
+      "pattern": "^Failed to select workspace:\\s*(.+)$",
+      "replace": "选择工作区失败：$1"
+    },
+    {
+      "pattern": "^Failed to create (.+?):\\s*(.+)$",
+      "replace": "创建 $1 失败：$2"
+    },
+    {
+      "pattern": "^Failed to archive (project|workspace|conversation|environment)$",
+      "replace": "归档 $1 失败"
+    },
+    {
+      "pattern": "^Couldn't switch to (.+?):\\s*(.+)$",
+      "replace": "切换到 $1 失败：$2"
+    },
+    {
+      "pattern": "^Couldn't save base branch:\\s*(.+)$",
+      "replace": "保存基准分支失败：$1"
+    },
+    {
+      "pattern": "^Error while running:\\s*(.+)$",
+      "replace": "运行出错：$1"
+    },
+    {
+      "pattern": "^Error while running (.+)$",
+      "replace": "运行 $1 时出错"
+    },
+    {
+      "pattern": "^Invalid notebook JSON:\\s*(.+)$",
+      "replace": "笔记本 JSON 格式无效：$1"
+    },
+    {
+      "pattern": "^Preview unavailable — (.+)$",
+      "replace": "预览不可用 — $1"
+    },
+    {
+      "pattern": "^Live preview unavailable · (.+)$",
+      "replace": "实时预览不可用 · $1"
+    },
+    {
+      "pattern": "^(\\d+) agents? working, live preview unavailable$",
+      "replace": "$1 个智能体正在工作，实时预览不可用"
+    },
+    {
+      "pattern": "^GitHub token validation failed \\(status (\\d+)\\)\\.$",
+      "replace": "GitHub Token 校验失败（HTTP 状态码 $1）。"
+    },
+    {
+      "pattern": "^Can't access \"(.+?)\"\\. macOS privacy settings are blocking Antigravity from this location\\. Allow Antigravity in System Settings > Privacy & Security > Files and Folders \\(or Full Disk Access\\)\\.$",
+      "replace": "无法访问「$1」。macOS 隐私设置拦截了 Antigravity 的访问权限，请在「系统设置 > 隐私与安全性 > 文件与文件夹（或完全磁盘访问权限）」中允许 Antigravity。"
+    },
+    {
+      "pattern": "^Resource not found:\\s*(.+)$",
+      "replace": "未找到资源：$1"
+    },
+    {
+      "pattern": "^Page (\\d+) failed to load$",
+      "replace": "第 $1 页加载失败"
+    },
+    {
+      "pattern": "^Failed to fetch PDF:\\s*(.+)$",
+      "replace": "加载 PDF 失败：$1"
+    },
+    {
+      "pattern": "^Failed to fetch artifact:\\s*(.+)$",
+      "replace": "获取产物失败：$1"
+    },
+    {
+      "pattern": "^Failed to fetch file:\\s*(.+)$",
+      "replace": "获取文件失败：$1"
+    },
+    {
+      "pattern": "^Disconnected from logs for (.+)$",
+      "replace": "与「$1」的日志流连接已断开"
+    },
+    {
+      "pattern": "^(.+?) \\(Error ID: (.+?)\\)$",
+      "replace": "$1（错误 ID：$2）"
+    }
+  ]
+}

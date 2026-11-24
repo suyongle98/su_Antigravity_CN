@@ -1,0 +1,16 @@
+{
+  "name": "su-antigravity-cn",
+  "version": "1.0.0",
+  "description": "Zero-dependency clean-room Chinese localization tool for Antigravity (Windows Electron)",
+  "type": "module",
+  "license": "CC-BY-NC-SA-4.0",
+  "author": "su",
+  "scripts": {
+    "status": "node src/cli.mjs status",
+    "apply": "node src/cli.mjs apply",
+    "restore": "node src/cli.mjs restore",
+    "lint:dict": "node scripts/lint-dict.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {}
+}

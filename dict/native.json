@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "description": "原生层词典（基于官方 Antigravity v2.35.1 纯净原版扫描，100% 原创翻译，重点覆盖原生菜单、托盘、更新器、启动/WSL/SSH/权限/浏览器弹窗与报错）"
+  },
+  "menuLabels": {
+    "File": "文件",
+    "Edit": "编辑",
+    "View": "视图",
+    "Window": "窗口",
+    "Help": "帮助",
+    "New Window": "新建窗口",
+    "Connect to WSL": "连接到 WSL",
+    "Reopen Locally": "在本地重新打开",
+    "Docs": "官方文档",
+    "Check for Updates": "检查更新",
+    "Checking for Updates...": "正在检查更新…",
+    "Downloading Update...": "正在下载更新…",
+    "Restart to Update": "重启以应用更新",
+    "Undo": "撤销",
+    "Redo": "重做",
+    "Cut": "剪切",
+    "Copy": "复制",
+    "Paste": "粘贴",
+    "Paste and Match Style": "粘贴并匹配样式",
+    "Delete": "删除",
+    "Select All": "全选",
+    "Reload": "重新加载",
+    "Force Reload": "强制重新加载",
+    "Toggle Developer Tools": "切换开发者工具",
+    "Actual Size": "实际大小",
+    "Zoom In": "放大",
+    "Zoom Out": "缩小",
+    "Toggle Full Screen": "切换全屏",
+    "Minimize": "最小化",
+    "Zoom": "缩放",
+    "Close": "关闭",
+    "Close Window": "关闭窗口",
+    "Quit": "退出",
+    "Exit": "退出",
+    "No agents running": "当前无运行中的智能体",
+    "Connection info…": "连接信息…"
+  },
+  "menuRegex": [
+    {
+      "pattern": "^Open (.+)$",
+      "replace": "打开 $1"
+    },
+    {
+      "pattern": "^Quit (.+)$",
+      "replace": "退出 $1"
+    },
+    {
+      "pattern": "^About (.+)$",
+      "replace": "关于 $1"
+    },
+    {
+      "pattern": "^Hide (.+)$",
+      "replace": "隐藏 $1"
+    },
+    {
+      "pattern": "^(\\d+) agents? running$",
+      "replace": "$1 个智能体运行中"
+    }
+  ],
+  "contextMenuExact": {
+    "Cut": "剪切",
+    "Copy": "复制",
+    "Paste": "粘贴",
+    "Delete": "删除",
+    "Select All": "全选",
+    "Rename": "重命名",
+    "Pin": "置顶",
+    "Unpin": "取消置顶",
+    "Star": "收藏",
+    "Unstar": "取消收藏",
+    "Archive": "归档",
+    "Unarchive": "取消归档",
+    "Duplicate": "创建副本",
+    "Copy Link": "复制链接",
+    "Copy Image": "复制图片",
+    "Copy Image Address": "复制图片地址",
+    "Copy Path": "复制路径",
+    "Copy Relative Path": "复制相对路径",
+    "Copy Message": "复制消息",
+    "Copy Code": "复制代码",
+    "Open Link in New Tab": "在新标签页中打开链接",
+    "Open in Browser": "在浏览器中打开",
+    "Open in External Browser": "在外部浏览器中打开",
+    "Reveal in File Explorer": "在文件资源管理器中显示",
+    "Show in Folder": "在文件夹中显示",
+    "Reload": "重新加载",
+    "Back": "后退",
+    "Forward": "前进",
+    "Inspect": "检查元素",
+    "Inspect Element": "检查元素",
+    "Close Tab": "关闭标签页",
+    "Close Other Tabs": "关闭其他标签页",
+    "Close Tabs to the Right": "关闭右侧标签页",
+    "Split Right": "向右分屏",
+    "Split Down": "向下分屏",
+    "New Conversation": "新建对话",
+    "Delete Conversation": "删除对话",
+    "Stop Agent": "停止智能体",
+    "Restart": "重启",
+    "Disconnect": "断开连接",
+    "Stop Server": "停止服务器",
+    "Connection info…": "连接信息…",
+    "Fork": "创建分支对话",
+    "Hide": "隐藏",
+    "Link Settings": "链接设置",
+    "Move Down": "下移",
+    "Move Up": "上移",
+    "Move to Group": "移至分组",
+    "New Group": "新建分组",
+    "Open In": "打开方式",
+    "Quote": "引用",
+    "Remove from Group": "移出分组",
+    "Settings": "设置",
+    "Share": "分享",
+    "Sort By": "排序方式",
+    "Split": "分屏",
+    "Stop": "停止",
+    "Telemetry": "遥测",
+    "Undo to Here": "撤销到此处",
+    "View Debug": "查看调试信息",
+    "Add Shortcut": "添加快捷键",
+    "Edit Shortcut": "编辑快捷键",
+    "Remove Shortcut": "移除快捷键",
+    "Reply": "回复",
+    "Reset to Default": "恢复默认",
+    "Close Tabs to the Left": "关闭左侧标签页",
+    "Create Project": "新建项目",
+    "Delete Permanently": "永久删除",
+    "Interrupt Agent": "中断智能体",
+    "Keep Open": "保持打开",
+    "Kill Terminal": "终止终端",
+    "Maximize": "最大化",
+    "New Agent Script": "新建智能体脚本",
+    "Remove from Split": "移出分屏",
+    "Replace with New": "替换为新建",
+    "Reset Zoom": "重置缩放",
+    "Restore": "恢复",
+    "Split Terminal": "拆分终端",
+    "Browser": "浏览器",
+    "Conversations": "对话",
+    "Files": "文件",
+    "Inbox": "收件箱",
+    "Plugins": "插件",
+    "Recent": "最近",
+    "Remote": "远程",
+    "This Computer": "本机",
+    "System default": "系统默认",
+    "Runs on this computer": "在本机运行",
+    "Runs remotely": "在远程运行",
+    "SSH Config": "SSH 配置",
+    "Main Agent": "主智能体",
+    "Conversation Name": "对话名称",
+    "Conversation ID": "对话 ID",
+    "Project Name": "项目名称",
+    "Idle": "空闲",
+    "Working": "工作中",
+    "Running": "运行中",
+    "Needs Input": "需要输入",
+    "Review": "待审阅",
+    "Resolved": "已解决",
+    "Unread": "未读"
+  },
+  "contextMenuRegex": [
+    {
+      "pattern": "^Open \"(.+)\"$",
+      "replace": "打开「$1」"
+    },
+    {
+      "pattern": "^Copy \"(.+)\"$",
+      "replace": "复制「$1」"
+    }
+  ],
+  "staticReplacements": {
+    "dist/main.js": [
+      {
+        "id": "main-binary-not-found-msg",
+        "from": "const msg = `language_server binary not found at:\\n${languageServer_1.LS_BINARY}\\n\\nPlease build set a valid location.`;",
+        "to": "const msg = `未找到核心组件 language_server 可执行文件：\\n${languageServer_1.LS_BINARY}\\n\\n请检查 Antigravity 安装目录是否完整，或重新安装官方程序。`;"
+      },
+      {
+        "id": "main-binary-not-found-title",
+        "from": "await electron_1.dialog.showErrorBox('Binary not found', msg);",
+        "to": "await electron_1.dialog.showErrorBox('缺少核心程序文件（Binary not found）', msg);"
+      },
+      {
+        "id": "main-wsl-not-found-dialog",
+        "from": "                title: 'WSL distro not found',\n                message: `The WSL distro \"${WSL_DISTRO}\" is no longer installed.`,\n                detail: 'Antigravity opened on Windows instead.',",
+        "to": "                title: '未找到 WSL 发行版',\n                message: `WSL 发行版「${WSL_DISTRO}」已不存在或已被卸载。`,\n                detail: 'Antigravity 已自动改用本地 Windows 模式启动。',"
+      },
+      {
+        "id": "main-wsl-setup-failed-msg",
+        "from": "const msg = `Failed to install the server into WSL distro \"${WSL_DISTRO}\":\\n${err.message}`;",
+        "to": "const msg = `向 WSL 发行版「${WSL_DISTRO}」安装服务端失败：\\n${err.message}`;"
+      },
+      {
+        "id": "main-wsl-setup-failed-title",
+        "from": "await electron_1.dialog.showErrorBox('WSL setup failed', msg);",
+        "to": "await electron_1.dialog.showErrorBox('WSL 环境初始化失败（WSL setup failed）', msg);"
+      },
+      {
+        "id": "main-startup-failed-title",
+        "from": "await electron_1.dialog.showErrorBox('Startup failed', msg);",
+        "to": "await electron_1.dialog.showErrorBox('启动失败（Startup failed）', msg);"
+      },
+      {
+        "id": "main-confirm-quit-dialog",
+        "from": "        buttons: ['Cancel', 'Quit'],\n        defaultId: 1,\n        cancelId: 0,\n        title: 'Confirm Quit',\n        message: 'Are you sure you want to quit?',\n        detail: 'There may be agents or background tasks running.',",
+        "to": "        buttons: ['取消', '退出'],\n        defaultId: 1,\n        cancelId: 0,\n        title: '确认退出',\n        message: '确定要退出 Antigravity 吗？',\n        detail: '当前可能仍有智能体或后台任务正在运行。',"
+      }
+    ],
+    "dist/languageServer.js": [
+      {
+        "id": "ls-startup-timeout",
+        "from": "reject(new Error(`Timeout: language server did not report its port within ${LS_STARTUP_TIMEOUT_MS / 1000}s`));",
+        "to": "reject(new Error(`启动超时：语言服务器在 ${LS_STARTUP_TIMEOUT_MS / 1000} 秒内未返回监听端口（请检查安全软件拦截或查看 LS 日志）。`));"
+      },
+      {
+        "id": "ls-unexpected-exit",
+        "from": "reject(new Error(`Language server exited unexpectedly (code=${code}, signal=${signal})`));",
+        "to": "reject(new Error(`语言服务器意外退出（code=${code}, signal=${signal}），请查看应用日志排查原因。`));"
+      },
+      {
+        "id": "ls-aborted-shutdown",
+        "from": "throw new Error('Language server startup aborted during shutdown');",
+        "to": "throw new Error('应用正在关闭，已中止语言服务器启动');"
+      }
+    ],
+    "dist/updater.js": [
+      {
+        "id": "updater-no-updates-dialog",
+        "from": "                title: 'Check for Updates',\n                message: 'No updates available',\n                buttons: ['OK'],",
+        "to": "                title: '检查更新',\n                message: '当前已是最新版本，暂无可用更新',\n                buttons: ['确定'],"
+      }
+    ],
+    "dist/wsl.js": [
+      {
+        "id": "wsl-wrong-distro-error",
+        "from": "                error: `This folder belongs to the WSL distro \"${unc[1]}\", but this window is connected to \"${distro}\".`,",
+        "to": "                error: `该文件夹属于 WSL 发行版「${unc[1]}」，但当前窗口连接的是「${distro}」。`,"
+      },
+      {
+        "id": "wsl-windows-fs-warning",
+        "from": "            warning: 'This folder is on the Windows filesystem. Accessing it from WSL (via /mnt) can be slow — for best performance keep projects inside the WSL filesystem.',",
+        "to": "            warning: '该文件夹位于 Windows 文件系统中。从 WSL 通过 /mnt 访问可能较慢，为获得最佳性能，建议将项目存放在 WSL 文件系统内。',"
+      },
+      {
+        "id": "wsl-cannot-open-location",
+        "from": "    return { error: `This location cannot be opened in WSL: ${winPath}` };",
+        "to": "    return { error: `无法在 WSL 中打开此路径：${winPath}` };"
+      },
+      {
+        "id": "wsl-install-failed",
+        "from": "reject(new Error(`WSL install failed (code=${code}): ${decodeWslOutput(Buffer.concat(stderrChunks))}`));",
+        "to": "reject(new Error(`WSL 服务端安装失败（code=${code}）：${decodeWslOutput(Buffer.concat(stderrChunks))}`));"
+      },
+      {
+        "id": "wsl-download-failed",
+        "from": "throw new Error(`Failed to download WSL server binary: HTTP ${res.status}`);",
+        "to": "throw new Error(`下载 WSL 服务端程序失败（HTTP ${res.status}），请检查网络连接或代理配置。`);"
+      },
+      {
+        "id": "wsl-status-downloading",
+        "from": "onStatus?.('Downloading the Antigravity binary\\u2026');",
+        "to": "onStatus?.('正在下载 Antigravity 服务端程序…');"
+      },
+      {
+        "id": "wsl-status-installing",
+        "from": "onStatus?.(`Installing into ${distro}\\u2026`);",
+        "to": "onStatus?.(`正在安装到 WSL 发行版 ${distro}…`);"
+      }
+    ],
+    "dist/provisionSplash.js": [
+      {
+        "id": "provision-splash-wsl-title",
+        "from": "<div>Setting up WSL: ${escapeHtml(distro)}</div>",
+        "to": "<div>正在初始化 WSL 环境：${escapeHtml(distro)}</div>"
+      }
+    ],
+    "dist/ideInstall/wizardHtml.js": [
+      {
+        "id": "wizard-title",
+        "from": "<title>Welcome to Antigravity</title>",
+        "to": "<title>欢迎使用 Antigravity</title>"
+      },
+      {
+        "id": "wizard-setting-up",
+        "from": ">Setting up…</div>",
+        "to": ">正在准备环境…</div>"
+      },
+      {
+        "id": "wizard-heading",
+        "from": "<h1>Welcome to the new Antigravity!</h1>",
+        "to": "<h1>欢迎使用全新 Antigravity！</h1>"
+      },
+      {
+        "id": "wizard-body",
+        "from": "<p>Antigravity has been redesigned to put agents first with new capabilities. If you'd still like a code editor, you can download it as a separate app named <b>Antigravity IDE</b>.</p>",
+        "to": "<p>全新设计的 Antigravity 以智能体为核心并带来了更强大的能力。如果你仍然需要代码编辑器，可将其作为独立应用 <b>Antigravity IDE</b> 单独下载。</p>"
+      },
+      {
+        "id": "wizard-checkbox",
+        "from": "<span>Download the Antigravity IDE</span>",
+        "to": "<span>同时下载 Antigravity IDE</span>"
+      },
+      {
+        "id": "wizard-btn",
+        "from": "id=\"btn-skip\">Explore the new Antigravity</button>",
+        "to": "id=\"btn-skip\">开始探索全新 Antigravity</button>"
+      }
+    ],
+    "dist/ipcHandlers.js": [
+      {
+        "id": "ipc-cannot-open-folder",
+        "from": "electron_1.dialog.showErrorBox('Cannot open folder', t.error);",
+        "to": "electron_1.dialog.showErrorBox('无法打开文件夹', t.error);"
+      },
+      {
+        "id": "ipc-folder-on-windows-fs",
+        "from": "message: 'Folder is on the Windows filesystem',",
+        "to": "message: '文件夹位于 Windows 文件系统中',"
+      },
+      {
+        "id": "ipc-open-workspace",
+        "from": "title: 'Open workspace',",
+        "to": "title: '打开工作区',"
+      },
+      {
+        "id": "ipc-open-workspaces",
+        "from": "title: 'Open workspaces',",
+        "to": "title: '打开多个工作区',"
+      },
+      {
+        "id": "ipc-select-download-folder",
+        "from": "title: 'Select Download Folder',",
+        "to": "title: '选择下载文件夹',"
+      }
+    ],
+    "dist/webviewPopupSecurity.js": [
+      {
+        "id": "sec-not-secure-labels",
+        "from": "    insecure: 'Not secure',\n    dangerous: '⚠ Not secure',",
+        "to": "    insecure: '不安全',\n    dangerous: '⚠ 连接不安全',"
+      },
+      {
+        "id": "sec-not-secure-summary",
+        "from": "const NOT_SECURE_SUMMARY = [\n    'Your connection to this site is not secure',\n    'You should not enter any sensitive information on this site (for ' +\n        'example, passwords or credit cards), because it could be stolen by ' +\n        'attackers.',\n];",
+        "to": "const NOT_SECURE_SUMMARY = [\n    '你与此网站的连接不安全',\n    '请勿在此网站输入任何敏感信息（例如密码或银行卡号），因为信息可能被攻击者窃取。',\n];"
+      },
+      {
+        "id": "sec-secure-summary",
+        "from": "    secure: [\n        'Connection is secure',\n        'Your information (for example, passwords or credit card numbers) is ' +\n            'private when it is sent to this site.',\n    ],",
+        "to": "    secure: [\n        '连接安全',\n        '你发送至此网站的信息（例如密码或银行卡号）均受到加密保护。',\n    ],"
+      },
+      {
+        "id": "sec-neutral-summary",
+        "from": "neutral: ['Connection security information is not available for this page'],",
+        "to": "neutral: ['当前页面无可用的连接安全信息'],"
+      },
+      {
+        "id": "sec-cert-lines",
+        "from": "        lines.push('', state.level === 'secure' ? 'Certificate is valid' : 'Certificate details');\n        if (state.certificateError) {\n            lines.push(`Error: ${state.certificateError}`);\n        }\n        lines.push(`Issued to: ${certificate.subjectName}`, `Issued by: ${certificate.issuer}`, `Valid from: ${formatDate(certificate.validFromMs)}`, `Valid until: ${formatDate(certificate.validToMs)}`);\n        if (certificate.protocol) {\n            lines.push(`Protocol: ${certificate.protocol}`);\n        }",
+        "to": "        lines.push('', state.level === 'secure' ? '证书有效' : '证书详情');\n        if (state.certificateError) {\n            lines.push(`错误详情：${state.certificateError}`);\n        }\n        lines.push(`颁发给：${certificate.subjectName}`, `颁发机构：${certificate.issuer}`, `生效时间：${formatDate(certificate.validFromMs)}`, `过期时间：${formatDate(certificate.validToMs)}`);\n        if (certificate.protocol) {\n            lines.push(`加密协议：${certificate.protocol}`);\n        }"
+      },
+      {
+        "id": "sec-conn-info-menu",
+        "from": "label: 'Connection info…',",
+        "to": "label: '连接信息…',"
+      },
+      {
+        "id": "sec-conn-info-dialog",
+        "from": "                        title: 'Connection info',\n                        message,\n                        detail,\n                        buttons: ['OK'],",
+        "to": "                        title: '连接信息',\n                        message,\n                        detail,\n                        buttons: ['确定'],"
+      }
+    ],
+    "dist/deviceChooser.js": [
+      {
+        "id": "device-kind-nouns",
+        "from": "const KIND_NOUNS = {\n    hid: 'HID device',\n    usb: 'USB device',\n    serial: 'serial port',\n};",
+        "to": "const KIND_NOUNS = {\n    hid: 'HID 设备',\n    usb: 'USB 设备',\n    serial: '串口设备',\n};"
+      },
+      {
+        "id": "device-chooser-dialog",
+        "from": "                        title: 'Connect a device',\n                        message: `${origin} wants to connect to a ${KIND_NOUNS[kind]}`,\n                        detail: cancelId\n                            ? 'Select a device:'\n                            : 'No compatible devices found.',\n                        buttons: [...snapshot.map(({ label }) => label), 'Cancel'],",
+        "to": "                        title: '连接外部设备',\n                        message: `${origin} 请求连接到一个 ${KIND_NOUNS[kind]}`,\n                        detail: cancelId\n                            ? '请选择要连接的设备：'\n                            : '未发现兼容的设备。',\n                        buttons: [...snapshot.map(({ label }) => label), '取消'],"
+      }
+    ],
+    "dist/webauthn.js": [
+      {
+        "id": "webauthn-passkey-dialog",
+        "from": "                        title: 'Choose a Passkey',\n                        message: `Sign in to ${rpLabel}`,\n                        detail: 'Select a passkey account to continue:',\n                        buttons: [...accountLabels, 'Cancel'],",
+        "to": "                        title: '选择 Passkey 通行密钥',\n                        message: `登录到 ${rpLabel}`,\n                        detail: '请选择一个 Passkey 账号以继续：',\n                        buttons: [...accountLabels, '取消'],"
+      }
+    ],
+    "dist/remote/sshArgs.js": [
+      {
+        "id": "ssh-linux-host-needed",
+        "from": "exports.LINUX_HOST_NEEDED = 'Antigravity needs a Linux host on x64 or arm64 with glibc 2.26 or newer.';",
+        "to": "exports.LINUX_HOST_NEEDED = 'Antigravity 远程主机需要 x64 或 arm64 架构的 Linux 系统（且 glibc 版本 >= 2.26）。';"
+      },
+      {
+        "id": "ssh-unknown-code",
+        "from": "return `Couldn't connect to the SSH host (${String(code)}).`;",
+        "to": "return `无法连接到 SSH 主机（错误码：${String(code)}）。`;"
+      },
+      {
+        "id": "ssh-auth-failed-texts",
+        "from": "const AUTH_FAILED_TEXT = {\n    yes: 'SSH authentication failed. Check your password, code or keys, then try again.',\n    onReconnect: 'SSH authentication failed. Click Reconnect to sign in again.',\n    no: \"SSH authentication failed. Antigravity can't answer password or code prompts on Windows yet: set up key-based login with ssh-agent, then try again.\",\n};",
+        "to": "const AUTH_FAILED_TEXT = {\n    yes: 'SSH 身份认证失败（AUTH_FAILED）。请检查密码、验证码或密钥配置后重试。',\n    onReconnect: 'SSH 身份认证失败（AUTH_FAILED）。请点击「重新连接」再次登录。',\n    no: 'SSH 身份认证失败（AUTH_FAILED）。Windows 暂不支持交互式密码/验证码输入，请先通过 ssh-agent 配置密钥免密登录后重试。',\n};"
+      },
+      {
+        "id": "ssh-err-invalid-dest",
+        "from": "return \"That SSH host isn't valid. Enter an alias from your SSH config or a host like user@host or user@host:2222.\";",
+        "to": "return 'SSH 主机地址无效（INVALID_DESTINATION）。请输入 SSH 配置文件中的别名，或使用 user@host、user@host:2222 格式。';"
+      },
+      {
+        "id": "ssh-err-hostkey-rejected",
+        "from": "            return prompts === 'no'\n                ? \"The host's SSH key is unknown or has changed. Save it with ssh in a terminal. If it changed, ask the host's owner first: the connection may be intercepted.\"\n                : \"The host's SSH key has changed or isn't trusted. If it changed, ask the host's owner first: the connection may be intercepted.\";",
+        "to": "            return prompts === 'no'\n                ? '目标主机的 SSH 指纹未知或已变更（HOSTKEY_REJECTED）。请先在终端用 ssh 连接并确认保存；若密钥发生变更，请先与主机管理员核实以防中间人攻击。'\n                : '目标主机的 SSH 指纹已变更或未被信任（HOSTKEY_REJECTED）。若密钥发生变更，请先与主机管理员核实以防连接被劫持。';"
+      },
+      {
+        "id": "ssh-err-connection-failed",
+        "from": "return `Couldn't connect to the SSH host. Check its name, your network and ssh config (e.g. a ProxyCommand), and that ssh to it works in a terminal${prompts === 'no' ? ' without a prompt' : ''}.`;",
+        "to": "return `无法连接到 SSH 主机（CONNECTION_FAILED）。请检查主机名、网络与 SSH 配置（如 ProxyCommand），并确认在终端中可直接 ssh 登录${prompts === 'no' ? '（无需交互式输入）' : ''}。`;"
+      },
+      {
+        "id": "ssh-err-config-invalid",
+        "from": "return \"SSH can't use your SSH config file. Fix the problem ssh reports, or choose another config file.\";",
+        "to": "return '无法解析 SSH 配置文件（SSH_CONFIG_INVALID）。请根据报错修复配置语法，或更换其他 SSH 配置文件。';"
+      },
+      {
+        "id": "ssh-err-forwarding-prohibited",
+        "from": "return 'SSH port forwarding failed. Make sure the server allows TCP forwarding (AllowTcpForwarding) for your account, then try again.';",
+        "to": "return 'SSH 端口转发失败（FORWARDING_PROHIBITED）。请确认服务端已为当前账号开启 TCP 转发（AllowTcpForwarding），然后重试。';"
+      },
+      {
+        "id": "ssh-err-unsupported-host",
+        "from": "return `The SSH host isn't supported. ${exports.LINUX_HOST_NEEDED} Windows and macOS hosts aren't supported yet.`;",
+        "to": "return `不支持此 SSH 主机（UNSUPPORTED_HOST）。${exports.LINUX_HOST_NEEDED} 暂不支持 Windows 和 macOS 远程主机。`;"
+      },
+      {
+        "id": "ssh-err-shared-home",
+        "from": "return 'Another host that shares your home directory runs the Antigravity server. Connect to that host, or connect again and choose Take Over.';",
+        "to": "return '共享同一主目录的另一台主机正在运行 Antigravity 服务端（SHARED_HOME_UNSUPPORTED）。请连接到该主机，或重新连接并选择「接管」。';"
+      },
+      {
+        "id": "ssh-err-install-failed",
+        "from": "return \"Couldn't install the Antigravity server on the SSH host. Make sure it has free disk space, and that it or this computer can download from the internet.\";",
+        "to": "return '无法在 SSH 主机上安装 Antigravity 服务端（INSTALL_FAILED）。请确认远程主机磁盘空间充足，且远程或本机具备正常联网下载能力。';"
+      },
+      {
+        "id": "ssh-err-ls-start-failed",
+        "from": "return `The Antigravity server failed to start on the SSH host. See its log in ~/${types_1.REMOTE_INSTALL_ROOT}/data on that host.`;",
+        "to": "return `远程 SSH 主机上的 Antigravity 服务端启动失败（LS_START_FAILED）。请检查该主机 ~/${types_1.REMOTE_INSTALL_ROOT}/data 目录中的日志。`;"
+      },
+      {
+        "id": "ssh-err-ls-stopped",
+        "from": "return 'The Antigravity server on the SSH host stopped. Reconnect to start it again.';",
+        "to": "return 'SSH 主机上的 Antigravity 服务端已停止（LS_STOPPED）。请重新连接以再次启动。';"
+      },
+      {
+        "id": "ssh-err-connection-closed",
+        "from": "return 'The SSH connection closed. Check your network connection, then reconnect.';",
+        "to": "return 'SSH 连接已中断（CONNECTION_CLOSED）。请检查网络连接后重新连接。';"
+      },
+      {
+        "id": "ssh-err-cancelled",
+        "from": "return 'The connection was cancelled.';",
+        "to": "return '连接已取消。';"
+      },
+      {
+        "id": "ssh-err-unknown",
+        "from": "return \"Couldn't connect to the SSH host. Try ssh to it in a terminal, and see the Antigravity log for details.\";",
+        "to": "return '无法连接到 SSH 主机（UNKNOWN）。请先尝试在终端中手动 ssh 连接，并查看 Antigravity 日志获取详细报错。';"
+      }
+    ],
+    "dist/remote/sshErrorText.js": [
+      {
+        "id": "ssh-code-and-logs",
+        "from": "return `Error code: ${err.code}\\nLogs: ${logPath()}`;",
+        "to": "return `错误码：${err.code}\\n日志路径：${logPath()}`;"
+      },
+      {
+        "id": "ssh-reported-by-remote",
+        "from": "return err.reportedByRemote ? `${label} reported: ${text}` : text;",
+        "to": "return err.reportedByRemote ? `远程主机 ${label} 返回：${text}` : text;"
+      },
+      {
+        "id": "ssh-closed-before-finish",
+        "from": ": 'The connection was closed before it finished.';",
+        "to": ": '连接在完成前已关闭。';"
+      },
+      {
+        "id": "ssh-windows-unsupported",
+        "from": "return `Windows SSH hosts aren't supported yet. ${sshArgs_1.LINUX_HOST_NEEDED}`;",
+        "to": "return `暂不支持连接 Windows SSH 主机。${sshArgs_1.LINUX_HOST_NEEDED}`;"
+      }
+    ],
+    "dist/remote/sshPrompts.js": [
+      {
+        "id": "ssh-prompt-touch-title",
+        "from": "const TOUCH_TITLE = 'Touch your security key';",
+        "to": "const TOUCH_TITLE = '请轻触你的安全密钥';"
+      },
+      {
+        "id": "ssh-prompt-html-body",
+        "from": "<p class=\"context\">Connecting to <span id=\"label\"></span></p>\n<h1 id=\"title\"></h1>\n<div id=\"message\"></div>\n<input id=\"answer\" type=\"password\" maxlength=\"1023\" autocomplete=\"off\" aria-labelledby=\"title\" aria-describedby=\"message\">\n<div id=\"retry\" class=\"note\" hidden>Asked again: your last answer may not have worked.</div>\n<div id=\"long\" class=\"note\" role=\"alert\" hidden>That's too long.</div>\n<div class=\"buttons\"><button id=\"cancel\" class=\"secondary\">Cancel</button><button id=\"continue\" class=\"primary\">Continue</button></div>",
+        "to": "<p class=\"context\">正在连接到 <span id=\"label\"></span></p>\n<h1 id=\"title\"></h1>\n<div id=\"message\"></div>\n<input id=\"answer\" type=\"password\" maxlength=\"1023\" autocomplete=\"off\" aria-labelledby=\"title\" aria-describedby=\"message\">\n<div id=\"retry\" class=\"note\" hidden>已再次请求验证：你上一次输入的内容可能不正确。</div>\n<div id=\"long\" class=\"note\" role=\"alert\" hidden>输入内容过长。</div>\n<div class=\"buttons\"><button id=\"cancel\" class=\"secondary\">取消</button><button id=\"continue\" class=\"primary\">继续</button></div>"
+      },
+      {
+        "id": "ssh-prompt-confirm-buttons",
+        "from": "buttons: confirm ? ['Yes', 'No'] : ['Cancel'],",
+        "to": "buttons: confirm ? ['是', '否'] : ['取消'],"
+      }
+    ],
+    "dist/remote/remoteManager.js": [
+      {
+        "id": "remote-choose-ssh-config",
+        "from": "title: 'Choose an SSH config file',",
+        "to": "title: '选择 SSH 配置文件',"
+      },
+      {
+        "id": "remote-choose-another-config",
+        "from": "                title: 'Choose another SSH config file',\n                ...refusal,\n                buttons: ['Choose Another File…', 'Cancel'],",
+        "to": "                title: '请选择其他 SSH 配置文件',\n                ...refusal,\n                buttons: ['选择其他文件…', '取消'],"
+      },
+      {
+        "id": "remote-stop-ssh-dialog",
+        "from": "                    buttons: ['Stop Server', 'Cancel'],\n                    defaultId: 1,\n                    cancelId: 1,\n                    title: 'Stop SSH server',\n                    message: `Stop the Antigravity server on ${entry.label}?`,\n                    detail: 'Agents running on this host will stop and its window will close. ' +\n                        'The server starts again the next time you connect.',",
+        "to": "                    buttons: ['停止服务端', '取消'],\n                    defaultId: 1,\n                    cancelId: 1,\n                    title: '停止 SSH 服务端',\n                    message: `确定要停止 ${entry.label} 上的 Antigravity 服务端吗？`,\n                    detail: '该主机上正在运行的智能体将被停止且窗口会关闭。下次连接时服务端会自动重新启动。',"
+      },
+      {
+        "id": "remote-not-connected",
+        "from": "            title: 'Stop SSH server',\n            message: `Not connected to ${label}`,\n            detail: 'Reconnect first, then stop its server.',",
+        "to": "            title: '停止 SSH 服务端',\n            message: `当前未连接到 ${label}`,\n            detail: '请先重新连接，然后再停止其服务端。',"
+      },
+      {
+        "id": "remote-mic-permission",
+        "from": "            buttons: ['Allow', \"Don't Allow\"],\n            // The host decides when this shows: a Return meant for it mustn't allow.\n            defaultId: 1,\n            cancelId: 1,\n            noLink: true,\n            title: 'Microphone access',\n            message: `Allow ${label} to use your microphone?`,\n            detail: `The page in this window comes from ${label}. If you allow it, that ` +\n                \"host can use this computer's microphone for voice whenever one of \" +\n                'its windows is open. Antigravity asks again after you quit it.',",
+        "to": "            buttons: ['允许', '不允许'],\n            // The host decides when this shows: a Return meant for it mustn't allow.\n            defaultId: 1,\n            cancelId: 1,\n            noLink: true,\n            title: '麦克风访问权限',\n            message: `允许远程主机 ${label} 使用你的麦克风吗？`,\n            detail: `此窗口页面来自 ${label}。若允许，只要其窗口处于打开状态，该主机即可使用本机麦克风进行语音输入。退出 Antigravity 后下次将重新询问。`,"
+      },
+      {
+        "id": "remote-org-signin",
+        "from": "            buttons: ['Sign In', 'Cancel'],\n            // The host decides when this shows: a Return meant for it mustn't accept.\n            defaultId: 1,\n            cancelId: 1,\n            title: 'Sign in',\n            message: `Sign in to your organization for ${entry.label}?`,",
+        "to": "            buttons: ['继续登录', '取消'],\n            // The host decides when this shows: a Return meant for it mustn't accept.\n            defaultId: 1,\n            cancelId: 1,\n            title: '组织账号登录确认',\n            message: `是否为远程主机 ${entry.label} 登录你的组织账号？`,"
+      },
+      {
+        "id": "remote-loopback-signin",
+        "from": "            buttons: ['Continue', 'Cancel'],\n            // The host decides when this shows: a Return meant for it mustn't accept.\n            defaultId: 1,\n            cancelId: 1,\n            title: 'Sign in',\n            message: `Finish this sign-in on ${entry.label}?`,",
+        "to": "            buttons: ['继续', '取消'],\n            // The host decides when this shows: a Return meant for it mustn't accept.\n            defaultId: 1,\n            cancelId: 1,\n            title: '登录确认',\n            message: `是否在远程主机 ${entry.label} 上完成此登录？`,"
+      },
+      {
+        "id": "remote-shared-home-takeover",
+        "from": "        buttons: ['Take Over', 'Cancel'],\n        defaultId: 1,\n        cancelId: 1,\n        title: 'Shared home directory',",
+        "to": "        buttons: ['接管服务端', '取消'],\n        defaultId: 1,\n        cancelId: 1,\n        title: '检测到共享主目录',"
+      },
+      {
+        "id": "remote-restart-server",
+        "from": "        buttons: ['Restart', 'Later'],\n        // Shows by itself: a Return meant for the page mustn't restart.\n        defaultId: 1,\n        cancelId: 1,\n        title: 'Restart SSH server',\n        message: `${label} is running server ${running}; this app is ${expected}. Restart the server now?`,\n        detail: `Any ${what} still running on it stops. The server starts again with this app's version.`,",
+        "to": "        buttons: ['立即重启', '稍后'],\n        // Shows by itself: a Return meant for the page mustn't restart.\n        defaultId: 1,\n        cancelId: 1,\n        title: '重启 SSH 服务端',\n        message: `远程主机 ${label} 当前运行服务端 ${running}，而本机应用版本为 ${expected}。是否立即重启服务端以同步版本？`,\n        detail: `当前运行中的任务或终端将会停止，随后服务端将以本机版本重新启动（${what}）。`,"
+      }
+    ]
+  }
+}
