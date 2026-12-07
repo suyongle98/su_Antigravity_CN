@@ -26,7 +26,7 @@
 
 ### 下载压缩包（开箱即用）
 
-1. 前往 **[Releases 页面](https://github.com/suyongle98/su_Antigravity_CN/releases/latest)** 下载最新的 `su_Antigravity_CN-v1.0.0-win.zip`（直链：[点击下载 v1.0.0](https://github.com/suyongle98/su_Antigravity_CN/releases/download/v1.0.0/su_Antigravity_CN-v1.0.0-win.zip)）。
+1. 前往 **[Releases 页面](https://github.com/suyongle98/su_Antigravity_CN/releases/latest)** 下载最新的 `su_Antigravity_CN-v1.1.0-win.zip`（直链：[点击下载 v1.1.0](https://github.com/suyongle98/su_Antigravity_CN/releases/download/v1.1.0/su_Antigravity_CN-v1.1.0-win.zip)）。
 2. 解压到任意文件夹（无需安装 Python 或 Node.js）。
 
 ### 方式一：双击菜单（推荐）

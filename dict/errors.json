@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "前端与通用报错专用库（基于 Antigravity v2.35.1 官方前端报错扫描，风格：中文人话清晰结论 + 保留关键错误码/技术细节）"
+    "description": "前端与通用报错专用库（基于 Antigravity v2.38.0 官方前端报错扫描，风格：中文人话清晰结论 + 保留关键错误码/技术细节）"
   },
   "exact": {
     "Error": "错误",
@@ -489,7 +489,57 @@
     "Failed to toggle fullscreen mode": "切换全屏模式失败",
     "Comments unavailable at this screen size": "当前屏幕尺寸下无法显示评论",
     "Search failed": "搜索失败",
-    "Unknown search error": "未知搜索错误"
+    "Unknown search error": "未知搜索错误",
+    "Environment error": "运行环境错误",
+    "Run error": "运行出错",
+    "Failed to save credential.": "保存凭据失败。",
+    "Failed to delete credential.": "删除凭据失败。",
+    "Failed to save configuration": "保存配置失败",
+    "Failed to delete API key. Please try again.": "删除 API 密钥失败，请重试。",
+    "Failed to reset API key. Please try again.": "重置 API 密钥失败，请重试。",
+    "Gemini API key status is unavailable.": "无法获取 Gemini API 密钥状态。",
+    "Could not reset quota right now. Please try again in a moment.": "暂时无法重置配额，请稍后再试。",
+    "Organization prepaid wallet is empty": "组织预付余额已用尽",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "你的组织 Antigravity 余额已用尽。在管理员充值前，提示词生成将暂停。",
+    "Could not verify app identity": "无法校验应用身份",
+    "App identity check is taking longer than expected": "应用身份校验耗时超出预期",
+    "Approve isn’t available for this action.": "此操作不支持直接批准。",
+    "Approve isn’t available: there is no screenshot of the target.": "无法批准：缺少目标界面的截图。",
+    "App permissions are unavailable right now.": "应用权限服务暂时不可用。",
+    "Couldn't save this choice. Choose an option below instead.": "无法保存此选项，请从下方重新选择。",
+    "Couldn't load Chrome profiles.": "无法加载 Chrome 配置文件。",
+    "Could not check Chrome profiles.": "无法检查 Chrome 配置文件。",
+    "Couldn't load Chrome sites.": "无法加载 Chrome 网站列表。",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome 运行期间阻止了 Cookie 读取。请在 Chrome 中打开 chrome://inspect/#remote-debugging，开启远程调试后重试。",
+    "Chrome blocked cookie access while running. Open": "Chrome 运行期间阻止了 Cookie 读取。请打开",
+    "Couldn't trust this folder.": "无法信任此文件夹。",
+    "Couldn't untrust this folder.": "无法取消信任此文件夹。",
+    "Workspace Trust is not available": "工作区信任功能当前不可用",
+    "Could not load plugin panels": "无法加载插件面板",
+    "Could not load plugin panels.": "无法加载插件面板。",
+    "Could not load the plugin panel.": "无法加载此插件面板。",
+    "Could not start the plugin panel.": "无法启动此插件面板。",
+    "Plugins are unavailable until your organization's policy loads.": "在组织策略加载完成前，插件功能暂不可用。",
+    "Sign-in is currently unavailable.": "登录服务当前不可用。",
+    "Voice dictation error": "语音听写出错",
+    "Voice dictation failed. Please try again.": "语音听写失败，请重试。",
+    "Voice dictation lost connection. Check your network and try again.": "语音听写连接已断开，请检查网络后重试。",
+    "Speech recognition service is failing, and the current model doesn't support direct audio file input.": "语音识别服务异常，且当前模型不支持直接输入音频文件。",
+    "AudioContext closed before fallback capture could start": "在备用录音启动前 AudioContext 已关闭",
+    "AudioWorklet and ScriptProcessorNode are unavailable": "AudioWorklet 与 ScriptProcessorNode 均不可用",
+    "Conversation is not open in this Hub window": "该对话未在当前主窗口中打开",
+    "Change details unavailable": "变更详情不可用",
+    "PR details unavailable": "PR 详情不可用",
+    "File Tree Component is not loaded.": "文件树组件尚未加载。",
+    "UI view does not exist.": "UI 视图不存在。",
+    "This request is no longer available.": "此请求已失效或不再可用。",
+    "Failed to get annotations": "获取批注失败",
+    "Failed to get all annotations": "获取全部批注失败",
+    "Cancel Render Page Failed": "取消页面渲染失败",
+    "Cancel Render Thumbnail Failed": "取消缩略图渲染失败",
+    "Failed to compress diagnostics logs for feedback:": "压缩反馈诊断日志失败：",
+    "Failed to delete agent:": "删除智能体失败：",
+    "Sorry, this account is ineligible to use": "抱歉，此账号暂不符合使用条件："
   },
   "regex": [
     {
@@ -1091,6 +1141,54 @@
     {
       "pattern": "^(.+?) \\(Error ID: (.+?)\\)$",
       "replace": "$1（错误 ID：$2）"
+    },
+    {
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "replace": "无法通过 $1 校验此应用。已禁用「允许」按钮，请拒绝此请求。"
+    },
+    {
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "replace": "无法通过 $1 校验此应用。已禁用「允许」按钮，请重试或拒绝此请求。"
+    },
+    {
+      "pattern": "^Environment variable \"(.+?)\" is already used by (.+?) in this scope\\. Choose a different (.+?) or delete the existing credential\\.$",
+      "replace": "环境变量「$1」在当前作用域中已被 $2 占用。请更换其他 $3，或先删除现有凭据。"
+    },
+    {
+      "pattern": "^The browser blocked the download of (.+)$",
+      "replace": "浏览器拦截了 $1 的下载"
+    },
+    {
+      "pattern": "^The preview did not respond on port (\\d+)\\.$",
+      "replace": "端口 $1 上的预览服务未响应。"
+    },
+    {
+      "pattern": "^Microphone access for (.+?) was denied\\. Quit and reopen the app to be asked again\\.$",
+      "replace": "$1 的麦克风访问权限已被拒绝。退出并重新打开应用后可再次弹出权限请求。"
+    },
+    {
+      "pattern": "^Blocked cross-origin subframe \"(.+?)\"$",
+      "replace": "已拦截跨域子框架「$1」"
+    },
+    {
+      "pattern": "^Blocked external popup navigation to \"(.+?)\"$",
+      "replace": "已拦截外部弹窗跳转到「$1」"
+    },
+    {
+      "pattern": "^Couldn't fetch the (.+?)'s title\\.$",
+      "replace": "无法获取 $1 的标题。"
+    },
+    {
+      "pattern": "^Timed out fetching the (.+?)'s title\\.$",
+      "replace": "获取 $1 的标题超时。"
+    },
+    {
+      "pattern": "^Couldn't load (.+?) title$",
+      "replace": "无法加载 $1 标题"
+    },
+    {
+      "pattern": "^Duplicate (.+?) name$",
+      "replace": "$1 名称重复"
     }
   ]
 }

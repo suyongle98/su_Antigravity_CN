@@ -99,8 +99,8 @@ function looksLikeUserUiText(s) {
   // 排除纯 snake_case / camelCase 代码标识符
   if (/^[a-z][a-zA-Z0-9_]*$/.test(t) && (/_/.test(t) || /[a-z][A-Z]/.test(t))) return false;
   if (/^[A-Z0-9_]{3,}$/.test(t)) return false;
-  // 必须以大写字母或数字或引号开头（或常见英文短语）
-  if (!/^[A-Z0-9"'“(]/.test(t)) return false;
+  // 必须以大写字母、数字、加号或引号开头（或常见英文短语，如 "+ Add secret"）
+  if (!/^[+A-Z0-9"'“(]/.test(t)) return false;
   return true;
 }
 

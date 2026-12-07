@@ -266,6 +266,13 @@ export function applyAllPatches(extractDir, options = {}) {
     exports.insertTrayMenuItem = function(position, options) {
       return origInsertTray(position, translateTemplateItem(options));
     };
+    if (typeof exports.setTrayComputerSection === 'function') {
+      const origSetComputerSection = exports.setTrayComputerSection;
+      exports.setTrayComputerSection = function(section) {
+        const localized = Array.isArray(section) ? section.map(translateTemplateItem) : section;
+        return origSetComputerSection(localized);
+      };
+    }
     const origUpdateCount = exports.updateTrayAgentCount;
     exports.updateTrayAgentCount = function(count) {
       origUpdateCount(count);

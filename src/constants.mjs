@@ -4,7 +4,7 @@
  */
 
 export const PROJECT_NAME = 'su_Antigravity_CN';
-export const PROJECT_VERSION = '1.0.0';
+export const PROJECT_VERSION = '1.1.0';
 export const LICENSE_SPDX = 'CC-BY-NC-SA-4.0';
 
 /** 写入 app.asar 根目录的元数据文件，用于 0 误判识别本项目补丁状态 */

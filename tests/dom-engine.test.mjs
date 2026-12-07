@@ -321,6 +321,30 @@ test('DOM 引擎：上下文精准歧义消解（New 徽章 vs 新建按钮、�
     ),
     'Antigravity 自定义系统的完整指南与参考手册。用于说明自定义项的工作原理、加载优先级与发现机制，并指导创建技能、规则、插件、Hook 与 MCP 服务器。'
   );
+
+  // 4. v2.38.0 新增界面文案（设置搜索、环境密钥/环境变量、Banked Resets、桌面操控权限、Chrome 导入）
+  assert.equal(engine.translate('Search settings'), '搜索设置');
+  assert.equal(
+    engine.translate('Configure global network secrets and environment variables for your remote environments.'),
+    '为你的远程环境配置全局网络密钥与环境变量。'
+  );
+  assert.equal(engine.translate('Network secrets'), '网络密钥');
+  assert.equal(engine.translate('+ Add secret'), '+ 添加密钥');
+  assert.equal(
+    engine.translate('Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.'),
+    '绝不会暴露在你的环境中。仅在向允许的主机发送请求时由代理服务器注入。'
+  );
+  assert.equal(engine.translate('No global network secrets saved yet.'), '尚未保存任何全局网络密钥。');
+  assert.equal(engine.translate('Environment variables'), '环境变量');
+  assert.equal(engine.translate('+ Add variable'), '+ 添加变量');
+  assert.equal(
+    engine.translate('Available directly inside your environment. Code running in the environment can read these values.'),
+    '可在环境中直接访问。环境内运行的代码可以读取这些变量值。'
+  );
+  assert.equal(engine.translate('No global environment variables saved yet.'), '尚未保存任何全局环境变量。');
+  assert.equal(engine.translate('Use banked reset (2 left)'), '使用储备重置（剩余 2 次）');
+  assert.equal(engine.translate('Computer use: app permissions'), '桌面操控：应用权限');
+  assert.equal(engine.translate('Approved Sites'), '已批准的网站');
 });
 
 test('词典质量门禁 scripts/lint-dict.mjs 全部通过（0 错误）', () => {

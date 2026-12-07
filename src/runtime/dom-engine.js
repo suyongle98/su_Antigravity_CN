@@ -767,7 +767,7 @@ function createDomI18nEngine(config = {}) {
   }
 
   const debugApi = {
-    version: config.version || '1.0.0',
+    version: config.version || '1.1.0',
     translate: (text) => translateCore(text),
     enableCollector: () => {
       collectorEnabled = true;

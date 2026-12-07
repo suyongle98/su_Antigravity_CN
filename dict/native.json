@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "原生层词典（基于官方 Antigravity v2.35.1 纯净原版扫描，100% 原创翻译，重点覆盖原生菜单、托盘、更新器、启动/WSL/SSH/权限/浏览器弹窗与报错）"
+    "description": "原生层词典（基于官方 Antigravity v2.38.0 纯净原版扫描，100% 原创翻译，重点覆盖原生菜单、托盘、更新器、启动/WSL/SSH/权限/浏览器弹窗与报错）"
   },
   "menuLabels": {
     "File": "文件",
@@ -38,7 +38,11 @@
     "Quit": "退出",
     "Exit": "退出",
     "No agents running": "当前无运行中的智能体",
-    "Connection info…": "连接信息…"
+    "Connection info…": "连接信息…",
+    "Stop all agents": "停止所有智能体",
+    "Review in Hub": "在主窗口查看",
+    "Deny && Stop": "拒绝并停止",
+    "Stop": "停止"
   },
   "menuRegex": [
     {
@@ -60,6 +64,22 @@
     {
       "pattern": "^(\\d+) agents? running$",
       "replace": "$1 个智能体运行中"
+    },
+    {
+      "pattern": "^(.+) · Needs confirmation$",
+      "replace": "$1 · 需要确认"
+    },
+    {
+      "pattern": "^(.+) · Needs permission$",
+      "replace": "$1 · 需要权限"
+    },
+    {
+      "pattern": "^(.+) · You're in control$",
+      "replace": "$1 · 由你接管"
+    },
+    {
+      "pattern": "^(.+) · Working$",
+      "replace": "$1 · 工作中"
     }
   ],
   "contextMenuExact": {
@@ -562,6 +582,13 @@
         "id": "remote-restart-server",
         "from": "        buttons: ['Restart', 'Later'],\n        // Shows by itself: a Return meant for the page mustn't restart.\n        defaultId: 1,\n        cancelId: 1,\n        title: 'Restart SSH server',\n        message: `${label} is running server ${running}; this app is ${expected}. Restart the server now?`,\n        detail: `Any ${what} still running on it stops. The server starts again with this app's version.`,",
         "to": "        buttons: ['立即重启', '稍后'],\n        // Shows by itself: a Return meant for the page mustn't restart.\n        defaultId: 1,\n        cancelId: 1,\n        title: '重启 SSH 服务端',\n        message: `远程主机 ${label} 当前运行服务端 ${running}，而本机应用版本为 ${expected}。是否立即重启服务端以同步版本？`,\n        detail: `当前运行中的任务或终端将会停止，随后服务端将以本机版本重新启动（${what}）。`,"
+      }
+    ],
+    "dist/computer/computerTray.js": [
+      {
+        "id": "computer-tray-notify-attention",
+        "from": "                title: row.status === 'needs_confirmation'\n                    ? 'An agent needs your confirmation'\n                    : 'An agent needs your permission',",
+        "to": "                title: row.status === 'needs_confirmation'\n                    ? '有智能体需要你的确认'\n                    : '有智能体需要你的权限',"
       }
     ]
   }

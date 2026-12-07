@@ -115,7 +115,7 @@ test('真实官方未汉化 app.asar.bak 离线沙箱全流程演练（不修改
     assert.equal(
       patchRes.report.staticMissed.length,
       0,
-      `官方 v2.35.1 原生静态替换存在未命中项:\n${JSON.stringify(patchRes.report.staticMissed, null, 2)}`
+      `官方 v2.38.0 原生静态替换存在未命中项:\n${JSON.stringify(patchRes.report.staticMissed, null, 2)}`
     );
 
     // 所有修改过的 JS 文件逐一通过 V8 --check 语法校验
